@@ -43,8 +43,8 @@ const FUNDS = [
 const STEPS = [
   { icon: Smartphone, t: "Download", d: "Get the app on iOS or Android." },
   { icon: FileCheck2, t: "Verify", d: "Secure digital KYC in minutes." },
-  { icon: Target, t: "Create Goals", d: "Tell us what you are saving for." },
-  { icon: TrendingUp, t: "Invest", d: "Get matched to a regulated fund. Grow." },
+  { icon: Target, t: "Create Goals", d: "Set your goal. We match it to a portfolio of regulated mutual funds." },
+  { icon: TrendingUp, t: "Invest", d: "Save regularly into your goals and grow your wealth." },
 ];
 
 function Index() {
