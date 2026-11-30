@@ -96,7 +96,7 @@ function Index() {
             <div className="awm-zoom overflow-hidden rounded-[32px] shadow-[var(--awm-shadow-lg)]">
               <img src={heroInvestor} alt="Investor checking her goals on the Alpha Wolf Goals app" width={1024} height={1280} fetchPriority="high" className="aspect-[4/5] w-full object-cover" />
             </div>
-            <div className="awm-glass-strong absolute -left-6 bottom-16 w-60 p-5 md:-left-12" style={{ animation: "awm-float 10s ease-in-out infinite" }}>
+            <div className="awm-glass-strong absolute -left-6 bottom-16 w-48 p-4 md:-left-12" style={{ animation: "awm-float 10s ease-in-out infinite" }}>
               <p className="text-[12px] text-[#0b1721]/60">Education goal</p>
               <p className="mt-1 font-[family-name:var(--awm-font-display)] text-[1.7rem] leading-none">$500</p>
               <svg viewBox="0 0 200 50" className="mt-3 h-10 w-full" aria-hidden>
