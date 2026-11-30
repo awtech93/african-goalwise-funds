@@ -43,7 +43,8 @@ const FUNDS = [
 const STEPS = [
   { icon: Smartphone, t: "Download", d: "Get the app on iOS or Android." },
   { icon: FileCheck2, t: "Verify", d: "Secure digital KYC in minutes." },
-  { icon: Target, t: "Invest", d: "Set a goal. Get matched. Grow." },
+  { icon: Target, t: "Create Goals", d: "Tell us what you are saving for." },
+  { icon: TrendingUp, t: "Invest", d: "Get matched to a regulated fund. Grow." },
 ];
 
 function Index() {
@@ -190,9 +191,9 @@ function Index() {
 
       {/* STEPS */}
       <section className="mx-auto max-w-6xl px-5 pb-8 md:px-10">
-        <h2 className="awm-h2 awm-reveal text-center">Three steps to <span className="awm-italic">start</span>.</h2>
-        <div className="relative mt-14 grid gap-5 md:grid-cols-3">
-          <div className="absolute left-[16%] right-[16%] top-[52px] hidden h-px bg-gradient-to-r from-transparent via-[#d6a93a] to-transparent md:block" />
+        <h2 className="awm-h2 awm-reveal text-center">Four steps to <span className="awm-italic">start</span>.</h2>
+        <div className="relative mt-14 grid gap-5 md:grid-cols-4">
+          <div className="absolute left-[12%] right-[12%] top-[52px] hidden h-px bg-gradient-to-r from-transparent via-[#d6a93a] to-transparent md:block" />
           {STEPS.map((s, i) => (
             <div key={s.t} className="awm-reveal relative text-center" style={d(i * 140)}>
               <span className="relative mx-auto flex size-[104px] items-center justify-center rounded-full awm-glass-strong !rounded-full">
