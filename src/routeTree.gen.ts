@@ -13,8 +13,6 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CookiePolicyRouteImport } from './routes/cookie-policy'
-import { Route as HowItWorksRouteImport } from './routes/how-it-works'
-import { Route as MutualFundsRouteImport } from './routes/mutual-funds'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as TermsOfServiceRouteImport } from './routes/terms-of-service'
 
@@ -38,16 +36,6 @@ const CookiePolicyRoute = CookiePolicyRouteImport.update({
   path: '/cookie-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const HowItWorksRoute = HowItWorksRouteImport.update({
-  id: '/how-it-works',
-  path: '/how-it-works',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MutualFundsRoute = MutualFundsRouteImport.update({
-  id: '/mutual-funds',
-  path: '/mutual-funds',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
@@ -64,8 +52,6 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/cookie-policy': typeof CookiePolicyRoute
-  '/how-it-works': typeof HowItWorksRoute
-  '/mutual-funds': typeof MutualFundsRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
 }
@@ -74,8 +60,6 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/cookie-policy': typeof CookiePolicyRoute
-  '/how-it-works': typeof HowItWorksRoute
-  '/mutual-funds': typeof MutualFundsRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
 }
@@ -85,8 +69,6 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/cookie-policy': typeof CookiePolicyRoute
-  '/how-it-works': typeof HowItWorksRoute
-  '/mutual-funds': typeof MutualFundsRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
 }
@@ -97,8 +79,6 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/cookie-policy'
-    | '/how-it-works'
-    | '/mutual-funds'
     | '/privacy-policy'
     | '/terms-of-service'
   fileRoutesByTo: FileRoutesByTo
@@ -107,8 +87,6 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/cookie-policy'
-    | '/how-it-works'
-    | '/mutual-funds'
     | '/privacy-policy'
     | '/terms-of-service'
   id:
@@ -117,8 +95,6 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/cookie-policy'
-    | '/how-it-works'
-    | '/mutual-funds'
     | '/privacy-policy'
     | '/terms-of-service'
   fileRoutesById: FileRoutesById
@@ -128,8 +104,6 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   CookiePolicyRoute: typeof CookiePolicyRoute
-  HowItWorksRoute: typeof HowItWorksRoute
-  MutualFundsRoute: typeof MutualFundsRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   TermsOfServiceRoute: typeof TermsOfServiceRoute
 }
@@ -164,20 +138,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CookiePolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/how-it-works': {
-      id: '/how-it-works'
-      path: '/how-it-works'
-      fullPath: '/how-it-works'
-      preLoaderRoute: typeof HowItWorksRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/mutual-funds': {
-      id: '/mutual-funds'
-      path: '/mutual-funds'
-      fullPath: '/mutual-funds'
-      preLoaderRoute: typeof MutualFundsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/privacy-policy': {
       id: '/privacy-policy'
       path: '/privacy-policy'
@@ -200,8 +160,6 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   CookiePolicyRoute: CookiePolicyRoute,
-  HowItWorksRoute: HowItWorksRoute,
-  MutualFundsRoute: MutualFundsRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   TermsOfServiceRoute: TermsOfServiceRoute,
 }

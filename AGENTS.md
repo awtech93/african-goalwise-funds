@@ -30,5 +30,6 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Site structure
-- Shared marketing components live in src/components/site; store/portal links and contact details live only in src/components/site/config.ts. Why: one place to update real URLs.
+- Shared marketing components live in src/components/site; store links and contact details live only in src/components/site/config.ts. Why: one place to update real URLs.
 - Contact form validates with zod and opens a prefilled email to support (no stored submissions). Why: no backend yet.
+- Brand styles are the awtech.org `.aw-marketing`/`awm-*` CSS in src/styles.css, applied on <body>. Why: user requires the exact awtech.org system.

@@ -1,15 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { BadgeCheck, Building2, FileSearch, Gauge, Landmark, Lock, Scale, Target, Users } from "lucide-react";
-import aboutOffice from "@/assets/about-office.jpg";
-import { PageHero } from "@/components/site/PageHero";
+import { Orbs } from "@/components/site/Orbs";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About Us — Alpha Wolf Goals" },
-      { name: "description", content: "Alpha Wolf Goals is a service of Alpha Wolf Technologies Inc., a licensed investment advisor offering regulated mutual funds from licensed asset managers across Africa." },
+      { name: "description", content: "A service of Alpha Wolf Technologies Inc., a licensed investment advisor offering regulated mutual funds across Africa." },
       { property: "og:title", content: "About Alpha Wolf Goals" },
-      { property: "og:description", content: "Institutional heritage, fiduciary duty and rigorous due diligence." },
+      { property: "og:description", content: "Institutional discipline, fiduciary duty, regulated funds." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -17,79 +15,50 @@ export const Route = createFileRoute("/about")({
   component: AboutPage,
 });
 
-const PILLARS = [
-  { icon: BadgeCheck, title: "Licensing & regulatory standing", text: "We verify each asset management company's licence, regulatory history and compliance record with its national capital markets authority." },
-  { icon: Gauge, title: "Investment process & performance", text: "We assess investment philosophy, risk management and consistency of risk-adjusted returns across market cycles." },
-  { icon: Building2, title: "Governance & operations", text: "We review board oversight, internal controls, audited financials, valuation practices and operational resilience." },
-  { icon: Lock, title: "Custody & transparency", text: "We confirm independent custody arrangements, fee disclosure and the quality and frequency of investor reporting." },
+const PRINCIPLES = [
+  { t: "Institutional heritage", d: "Built on the investment platform Alpha Wolf Technologies provides to financial institutions." },
+  { t: "Fiduciary duty", d: "As a licensed investment advisor, we act in your best interest." },
+  { t: "Goal-based philosophy", d: "Every goal gets its own horizon, target and fund mix." },
+  { t: "Independent custody", d: "Fund assets are held by independent custodians, segregated from managers and from us." },
 ];
+
+const PILLARS = ["Licensing & regulatory standing", "Investment process & performance", "Governance & operations", "Custody & transparency"];
 
 function AboutPage() {
   return (
     <>
-      <PageHero eyebrow="About us" title="Institutional discipline, made personal.">
-        Alpha Wolf Goals is the direct-to-investor wealth management service of Alpha Wolf Technologies Inc., a licensed investment advisor.
-      </PageHero>
-
-      <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-24 lg:grid-cols-2">
-        <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald">Our heritage</p>
-          <h2 className="mt-3 text-3xl font-bold text-midnight md:text-4xl">Built on the platform financial institutions trust.</h2>
-          <p className="mt-5 text-muted-foreground">Alpha Wolf Technologies Inc. builds investment management technology used by financial institutions. Alpha Wolf Goals brings that same institutional infrastructure, research and risk discipline directly to individual investors.</p>
-          <p className="mt-4 text-muted-foreground">Alpha Wolf Goals is not a separate company. It is a service operated by Alpha Wolf Technologies Inc. under its licence as an investment advisor, which means every recommendation we make is held to regulatory standards.</p>
-        </div>
-        <img src={aboutOffice} alt="Office overlooking an African coastal financial district at sunset" width={1536} height={1024} loading="lazy" className="w-full rounded-3xl shadow-elegant" />
-      </section>
-
-      <section className="bg-deep text-midnight-foreground">
-        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-24 lg:grid-cols-3">
-          <div className="lg:col-span-1">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald">Fiduciary duty</p>
-            <h2 className="mt-3 text-3xl font-bold md:text-4xl">Your interests come first. Always.</h2>
-          </div>
-          <div className="grid gap-5 sm:grid-cols-2 lg:col-span-2">
-            {[
-              { i: Scale, t: "Acting in your best interest", d: "As a licensed investment advisor, we are bound to recommend only what is suitable for your goals and risk profile." },
-              { i: FileSearch, t: "Independent selection", d: "We are not an asset manager. We select funds across licensed managers, free from the pressure to sell in-house products." },
-              { i: Users, t: "Suitability assessment", d: "Every investor completes a risk profile so recommendations reflect their horizon, capacity and comfort with risk." },
-              { i: BadgeCheck, t: "Full disclosure", d: "Fees, risks and fund documents are disclosed clearly before you invest — no hidden charges." },
-            ].map(({ i: I, t, d }) => (
-              <div key={t} className="glass-dark rounded-2xl p-6"><I className="size-6 text-emerald" /><h3 className="mt-4 text-lg font-semibold">{t}</h3><p className="mt-2 text-sm text-midnight-foreground/75">{d}</p></div>
-            ))}
-          </div>
+      <section className="relative overflow-hidden">
+        <Orbs />
+        <div className="relative mx-auto max-w-5xl px-5 pb-16 pt-16 md:px-10 md:pt-24">
+          <div className="awm-eyebrow mb-6 !text-[12px]">About us</div>
+          <h1 className="awm-h1">Institutional discipline, made <span className="awm-italic">personal</span>.</h1>
+          <p className="awm-lede mt-7 max-w-xl">Alpha Wolf Goals is a service of Alpha Wolf Technologies Inc., a licensed investment advisor.</p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-24">
-        <div className="max-w-2xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald">Due diligence</p>
-          <h2 className="mt-3 text-3xl font-bold text-midnight md:text-4xl">Our 4-pillar selection process</h2>
-          <p className="mt-4 text-muted-foreground">Before any fund reaches the app, its licensed asset management company must pass all four pillars — and is reviewed on an ongoing basis.</p>
-        </div>
-        <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {PILLARS.map((p, i) => (
-            <div key={p.title} className="glass rounded-3xl p-7">
-              <span className="font-display text-sm font-bold text-emerald">Pillar 0{i + 1}</span>
-              <p.icon className="mt-4 size-7 text-primary" />
-              <h3 className="mt-4 text-lg font-semibold text-midnight">{p.title}</h3>
-              <p className="mt-2 text-sm text-muted-foreground">{p.text}</p>
+      <section className="mx-auto max-w-5xl px-5 py-16 md:px-10">
+        <div className="grid gap-4 sm:grid-cols-2">
+          {PRINCIPLES.map((p) => (
+            <div key={p.t} className="awm-glass p-8">
+              <h2 className="awm-h3">{p.t}</h2>
+              <p className="mt-3 text-[15px] leading-relaxed text-[#0b1721]/65">{p.d}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="bg-secondary/60">
-        <div className="mx-auto grid max-w-7xl gap-6 px-6 py-24 md:grid-cols-2">
-          <div className="glass rounded-3xl p-8">
-            <Target className="size-7 text-primary" />
-            <h2 className="mt-4 text-2xl font-bold text-midnight">Goal-based investment philosophy</h2>
-            <p className="mt-3 text-muted-foreground">We start with what you're investing for, not with products. Each goal gets its own horizon, target and fund mix — so short-term needs stay stable while long-term goals can pursue growth.</p>
-          </div>
-          <div className="glass rounded-3xl p-8">
-            <Landmark className="size-7 text-primary" />
-            <h2 className="mt-4 text-2xl font-bold text-midnight">Independent custodian asset segregation</h2>
-            <p className="mt-3 text-muted-foreground">Fund assets are held by independent custodian institutions, legally segregated from the assets of the fund manager and of Alpha Wolf Technologies Inc. Your investments remain protected and ring-fenced.</p>
-          </div>
+      <section className="mx-auto max-w-5xl px-5 py-16 md:px-10">
+        <div className="awm-glass-dark p-10 md:p-14">
+          <div className="awm-eyebrow mb-4 !text-[12px] !text-[#d6a93a]">Due diligence</div>
+          <h2 className="awm-h2 !text-[#f7f3ec]">Four pillars. <span className="awm-italic !text-[#f0c660]">Every</span> manager.</h2>
+          <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {PILLARS.map((p, i) => (
+              <li key={p} className="border-t border-[#f7f3ec]/15 pt-5">
+                <span className="font-mono text-[11px] text-[#d6a93a]">0{i + 1}</span>
+                <p className="mt-2 text-[15px] text-[#f7f3ec]">{p}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
     </>
