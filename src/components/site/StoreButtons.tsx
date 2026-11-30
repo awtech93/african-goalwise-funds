@@ -11,9 +11,9 @@ export function PlayIcon() {
 export function StoreButtons({ variant = "primary", className }: { variant?: "primary" | "gold" | "ghost"; className?: string }) {
   const cls = cn("awm-btn", variant === "gold" ? "awm-btn-gold" : variant === "ghost" ? "awm-btn-ghost" : "awm-btn-primary");
   return (
-    <div className={cn("flex flex-wrap gap-3", className)}>
-      <a href={SITE.appStore} target="_blank" rel="noreferrer" className={cls}><AppleIcon />App Store</a>
-      <a href={SITE.playStore} target="_blank" rel="noreferrer" className={cls}><PlayIcon />Google Play</a>
+    <div className={cn("flex flex-nowrap gap-2 sm:gap-3", className)}>
+      <a href={SITE.appStore} target="_blank" rel="noreferrer" className={cn(cls, "min-w-0 flex-1 justify-center whitespace-nowrap sm:flex-none")}><AppleIcon />App Store</a>
+      <a href={SITE.playStore} target="_blank" rel="noreferrer" className={cn(cls, "min-w-0 flex-1 justify-center whitespace-nowrap sm:flex-none")}><PlayIcon />Google Play</a>
     </div>
   );
 }
