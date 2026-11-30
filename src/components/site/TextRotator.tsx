@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 type TextRotatorProps = {
-  statements: string[];
+  statements: { title: string; text: string }[];
   /** milliseconds between statements */
   interval?: number;
 };
@@ -21,22 +21,25 @@ export function TextRotator({ statements, interval = 10000 }: TextRotatorProps) 
     <div>
       <div className="grid">
         {statements.map((statement, i) => (
-          <p
-            key={statement}
+          <div
+            key={statement.title}
             aria-hidden={i !== active}
             className={[
-              "col-start-1 row-start-1 text-[15.5px] leading-relaxed text-[#0b1721]/65 transition-all duration-700 ease-out",
+              "col-start-1 row-start-1 transition-all duration-700 ease-out",
               i === active ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0",
             ].join(" ")}
           >
-            {statement}
-          </p>
+            <p className="font-display text-[1.35rem] leading-snug text-[#004f71]" style={{ fontFamily: "Fraunces, serif" }}>
+              {statement.title}
+            </p>
+            <p className="mt-2 text-[15.5px] leading-relaxed text-[#0b1721]/65">{statement.text}</p>
+          </div>
         ))}
       </div>
       <div className="mt-6 flex items-center gap-2">
         {statements.map((statement, i) => (
           <button
-            key={statement}
+            key={statement.title}
             type="button"
             onClick={() => setActive(i)}
             aria-label={`Show statement ${i + 1}`}

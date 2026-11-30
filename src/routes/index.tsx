@@ -44,9 +44,18 @@ const FUNDS = [
 ];
 
 const HERO_STATEMENTS = [
-  "Investing without a goal is just guessing. When every investment has a specific target and timeline, you eliminate emotional mistakes and invest with absolute clarity.",
-  "Money needs a destination to grow safely. Matching each goal to the right timeline ensures short-term needs stay protected while long-term wealth compounds.",
-  "Vague savings get spent; goals get achieved. Goal-based investing turns abstract figures into concrete milestones, keeping your wealth building disciplined and consistent.",
+  {
+    title: "Invest with clarity, not guesswork.",
+    text: "Investing without a goal is just guessing. When every investment has a specific target and timeline, you eliminate emotional mistakes and invest with absolute clarity. Download the app below and set your first goal today.",
+  },
+  {
+    title: "Give your money a destination.",
+    text: "Money needs a destination to grow safely. Matching each goal to the right timeline ensures short-term needs stay protected while long-term wealth compounds. Get the app on the App Store or Google Play to start.",
+  },
+  {
+    title: "Turn savings into milestones.",
+    text: "Vague savings get spent; goals get achieved. Goal-based investing turns abstract figures into concrete milestones, keeping your wealth building disciplined and consistent. Download Alpha Wolf Goals below and begin now.",
+  },
 ];
 
 const STEPS = [
