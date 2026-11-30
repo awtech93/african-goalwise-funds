@@ -78,7 +78,7 @@ function Index() {
               Powered by Alpha Wolf Technologies Inc.
             </div>
             <h1 className="awm-h1 awm-reveal mt-7" style={d(80)}>
-              Grow your <span className="awm-italic awm-underline">wealth</span> with SMART financial goals.
+              Grow your <span className="awm-italic awm-underline">wealth</span> with SMART goals.
             </h1>
             <div className="awm-reveal mt-7 max-w-lg" style={d(160)}>
               <TextRotator statements={HERO_STATEMENTS} interval={10000} />
