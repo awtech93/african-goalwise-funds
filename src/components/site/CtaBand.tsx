@@ -9,7 +9,7 @@ export function CtaBand() {
         <div className="relative">
           <div className="awm-eyebrow mb-5 !text-[12px] !text-[#d6a93a]">Download the app</div>
           <h2 className="awm-h2 !text-[#f7f3ec]">Your goals, <span className="awm-italic !text-[#f0c660]">in your pocket</span>.</h2>
-          <p className="mt-5 max-w-md text-[16px] text-[#f7f3ec]/70">Open an account in minutes. Invest from XAF 10,000.</p>
+          <p className="mt-5 max-w-md text-[16px] text-[#f7f3ec]/70">Open an account in minutes. Invest from $10.</p>
           <StoreButtons variant="gold" className="mt-8" />
         </div>
         <div className="relative mx-auto w-full max-w-[300px]" style={{ animation: "awm-float 9s ease-in-out infinite" }}>
