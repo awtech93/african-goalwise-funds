@@ -29,13 +29,14 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <Link to="/" hash="download" className="awm-btn awm-btn-primary hidden md:inline-flex !py-2.5 !px-5">Download App</Link>
+        <span className="hidden md:inline-flex">
+          <Link to="/" hash="download" className="awm-btn awm-btn-primary !py-2.5 !px-5">Download App</Link>
+        </span>
         <button className="md:hidden" onClick={() => setOpen(!open)} aria-label="Toggle menu">{open ? <X /> : <Menu />}</button>
       </div>
       {open && (
         <nav className="flex flex-col gap-1 px-5 pb-6 md:hidden">
           {NAV.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} className="py-2.5 text-[15px]">{n.label}</Link>)}
-          <Link to="/" hash="download" onClick={() => setOpen(false)} className="awm-btn awm-btn-primary mt-2">Download App</Link>
         </nav>
       )}
     </header>
