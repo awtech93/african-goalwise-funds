@@ -445,5 +445,10 @@
 
 /* Store buttons: slightly smaller on phones so the pair sits centered with breathing room */
 @media (max-width: 639px) {
-  .awm-btn.awm-store-btn { padding: 10px 15px; font-size: 13.5px; gap: 6px; }
+  .awm-btn.awm-store-btn { padding: 12px 15px; font-size: 15px; gap: 6px; }
+}
+/* Store buttons at 1.2x the base button size */
+@media (min-width: 640px) {
+  .awm-btn.awm-store-btn { padding: 17px 29px; font-size: 17.4px; gap: 10px; }
+  .awm-btn.awm-store-btn svg { width: 22px; height: 22px; }
 }
