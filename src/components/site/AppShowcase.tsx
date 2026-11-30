@@ -17,9 +17,9 @@ export function AppPhone({ className }: { className?: string }) {
 }
 
 const CARDS = [
-  { icon: Target, k: "Goals on track", v: "5 of 6", pos: "left-[-8%] top-[22%]", delay: "0s" },
-  { icon: TrendingUp, k: "Total goal value", v: "₣252,837", pos: "right-[-10%] top-[48%]", delay: "1.5s" },
-  { icon: ShieldCheck, k: "Regulated funds only", v: "Licensed advisor", pos: "left-[-4%] bottom-[12%]", delay: "3s" },
+  { icon: Target, k: "Goals on track", v: "5 of 6", pos: "left-0 top-[20%] sm:left-[-8%] sm:top-[22%]", delay: "0s" },
+  { icon: TrendingUp, k: "Total goal value", v: "₣252,837", pos: "right-0 top-[48%] sm:right-[-10%]", delay: "1.5s" },
+  { icon: ShieldCheck, k: "Regulated funds only", v: "Licensed advisor", pos: "left-0 bottom-[12%] sm:left-[-4%]", delay: "3s" },
 ];
 
 /** Phone with soft rings and floating glass stats for the app section. */
@@ -37,11 +37,11 @@ export function AppShowcase() {
         </div>
       </div>
       {CARDS.map((c) => (
-        <div key={c.k} className={cn("awm-glass-strong absolute hidden items-center gap-3 !rounded-2xl px-4 py-3 sm:flex", c.pos)} style={{ animation: `awm-float 8s ease-in-out ${c.delay} infinite` }}>
-          <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-[#004f71] text-[#f0c660]"><c.icon className="size-4" /></span>
+        <div key={c.k} className={cn("awm-glass-strong absolute flex items-center gap-2 !rounded-2xl px-3 py-2 sm:gap-3 sm:px-4 sm:py-3", c.pos)} style={{ animation: `awm-float 8s ease-in-out ${c.delay} infinite` }}>
+          <span className="flex size-7 sm:size-9 shrink-0 items-center justify-center rounded-full bg-[#004f71] text-[#f0c660]"><c.icon className="size-4" /></span>
           <span className="leading-tight">
-            <span className="block text-[11px] uppercase tracking-[0.14em] text-[#0b1721]/50">{c.k}</span>
-            <span className="block font-serif text-[16px] text-[#004f71]">{c.v}</span>
+            <span className="block text-[9px] sm:text-[11px] uppercase tracking-[0.14em] text-[#0b1721]/50">{c.k}</span>
+            <span className="block font-serif text-[13px] sm:text-[16px] text-[#004f71]">{c.v}</span>
           </span>
         </div>
       ))}
