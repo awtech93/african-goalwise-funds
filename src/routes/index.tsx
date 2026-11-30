@@ -11,6 +11,7 @@ import { Orbs } from "@/components/site/Orbs";
 import { Marquee } from "@/components/site/Marquee";
 import { Counter } from "@/components/site/Counter";
 import { CtaBand } from "@/components/site/CtaBand";
+import { TextRotator } from "@/components/site/TextRotator";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -42,6 +43,12 @@ const FUNDS = [
   { icon: Building2, name: "Real Estate Mutual Funds", note: "Property income without owning property.", risk: 2 },
 ];
 
+const HERO_STATEMENTS = [
+  "Investing without a goal is just guessing. When every investment has a specific target and timeline, you eliminate emotional mistakes and invest with absolute clarity.",
+  "Money needs a destination to grow safely. Matching each goal to the right timeline ensures short-term needs stay protected while long-term wealth compounds.",
+  "Vague savings get spent; goals get achieved. Goal-based investing turns abstract figures into concrete milestones, keeping your wealth building disciplined and consistent.",
+];
+
 const STEPS = [
   { icon: Smartphone, t: "Download", d: "Get the app on iOS or Android." },
   { icon: FileCheck2, t: "Verify", d: "Secure digital KYC in minutes." },
@@ -64,12 +71,9 @@ function Index() {
             <h1 className="awm-h1 awm-reveal mt-7" style={d(80)}>
               Grow your <span className="awm-italic awm-underline">wealth</span> with SMART financial goals.
             </h1>
-            <p className="awm-lede awm-reveal mt-7 max-w-lg" style={d(160)}>
-              Regulated mutual funds from licensed asset managers across Africa — chosen for you by a licensed investment advisor.
-            </p>
-            <p className="awm-reveal mt-5 max-w-lg text-[15.5px] leading-relaxed text-[#0b1721]/65" style={d(200)}>
-              Mutual funds give you easy, diversified access to the best publicly listed companies in Africa — one investment, many holdings.
-            </p>
+            <div className="awm-reveal mt-7 max-w-lg" style={d(160)}>
+              <TextRotator statements={HERO_STATEMENTS} interval={10000} />
+            </div>
             <div className="awm-reveal mt-9 flex flex-wrap items-center gap-3" style={d(240)}>
               <StoreButtons />
             </div>
