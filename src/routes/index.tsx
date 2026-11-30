@@ -66,7 +66,6 @@ function Index() {
             </p>
             <div className="awm-reveal mt-9 flex flex-wrap items-center gap-3" style={d(240)}>
               <StoreButtons />
-              <Link to="/" hash="funds" className="awm-btn awm-btn-ghost">Explore Mutual Funds <ArrowRight className="size-4" /></Link>
             </div>
             <div className="awm-reveal mt-10 flex items-center gap-6 text-[13px] text-[#0b1721]/60" style={d(320)}>
               <span className="flex items-center gap-2"><ShieldCheck className="size-4 text-[#004f71]" />Regulated funds only</span>
