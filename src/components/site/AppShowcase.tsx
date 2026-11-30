@@ -31,8 +31,8 @@ export function AppShowcase() {
         <span className="absolute size-[80%] rounded-full border border-[#004f71]/15" />
         <span className="absolute size-[60%] rounded-full bg-[#d6a93a]/25 blur-3xl" />
       </div>
-      <div className="relative mx-auto w-[66%] [perspective:1400px]">
-        <div className="[transform:rotateY(-10deg)_rotateX(4deg)]">
+      <div className="relative mx-auto w-[66%]">
+        <div>
           <AppPhone />
         </div>
       </div>

@@ -13,7 +13,7 @@ export function CtaBand() {
           <StoreButtons variant="gold" className="mt-8" />
         </div>
         <div className="relative mx-auto w-full max-w-[240px]">
-          <AppPhone className="[transform:rotate(-4deg)]" />
+          <AppPhone />
         </div>
       </div>
     </section>
