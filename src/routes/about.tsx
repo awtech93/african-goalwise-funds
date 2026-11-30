@@ -36,7 +36,7 @@ function AboutPage() {
         <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-12 md:px-10 md:pt-20">
           <div className="awm-eyebrow awm-reveal mb-6 !text-[12px]">About us</div>
           <h1 className="awm-h1 awm-reveal max-w-4xl" style={d(80)}>Institutional discipline, made <span className="awm-italic">personal</span>.</h1>
-          <p className="awm-lede awm-reveal mt-7 max-w-xl" style={d(160)}>Alpha Wolf Goals is a service of Alpha Wolf Technologies Inc., a licensed investment advisor.</p>
+          <p className="awm-lede awm-reveal mt-7 max-w-xl" style={d(160)}>Alpha Wolf Goals is a goal-based investment service from Alpha Wolf Technologies Inc., a licensed investment advisor, offering regulated mutual funds across Africa, each matched to its own horizon, target and risk profile.</p>
           <div className="awm-reveal awm-zoom mt-14 overflow-hidden rounded-[32px] shadow-[var(--awm-shadow-lg)]" style={d(240)}>
             <img src={aboutBuilding} alt="Modern office building at golden hour" width={1536} height={1024} fetchPriority="high" className="aspect-[21/9] w-full object-cover" />
           </div>
