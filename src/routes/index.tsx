@@ -56,7 +56,7 @@ function Index() {
           <div>
             <div className="awm-reveal inline-flex items-center gap-2.5 rounded-full awm-glass !rounded-full px-4 py-2 text-[12.5px] text-[#0b1721]/75">
               <span className="awm-live size-2 rounded-full bg-[hsl(var(--awm-mint))]" />
-              A service of Alpha Wolf Technologies Inc.
+              Powered by Alpha Wolf Technologies Inc.
             </div>
             <h1 className="awm-h1 awm-reveal mt-7" style={d(80)}>
               Grow your <span className="awm-italic awm-underline">wealth</span> via goals.
