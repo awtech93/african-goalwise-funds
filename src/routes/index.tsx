@@ -59,7 +59,7 @@ function Index() {
               A service of Alpha Wolf Technologies Inc.
             </div>
             <h1 className="awm-h1 awm-reveal mt-7" style={d(80)}>
-              Grow toward your goals, <span className="awm-italic awm-underline">wisely</span>.
+              Grow your <span className="awm-italic awm-underline">wealth</span> via goals.
             </h1>
             <p className="awm-lede awm-reveal mt-7 max-w-lg" style={d(160)}>
               Regulated mutual funds from licensed asset managers across Africa — chosen for you by a licensed investment advisor.
