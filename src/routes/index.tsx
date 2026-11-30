@@ -81,7 +81,7 @@ function Index() {
               Grow your <span className="awm-italic awm-underline">wealth</span> with SMART goals.
             </h1>
             <div className="awm-reveal mt-7 max-w-lg" style={d(160)}>
-              <TextRotator statements={HERO_STATEMENTS} interval={10000} />
+              <TextRotator statements={HERO_STATEMENTS} interval={20000} />
             </div>
             <div className="awm-reveal mt-9 flex flex-wrap items-center gap-3" style={d(240)}>
               <StoreButtons />
