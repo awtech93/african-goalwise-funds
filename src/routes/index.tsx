@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Bot, Building2, FileCheck2, Landmark, Lock, ScrollText, ShieldCheck, Smartphone, Target, TrendingUp } from "lucide-react";
 import heroInvestor from "@/assets/hero-investor.jpg";
-import appMockup from "@/assets/app-mockup.jpg";
+import { PhoneFrame } from "@/components/site/PhoneFrame";
 import goalFamily from "@/assets/goal-family.jpg";
 import goalRetirement from "@/assets/goal-retirement.jpg";
 import goalProject from "@/assets/goal-project.jpg";
@@ -189,9 +189,9 @@ function Index() {
       {/* APP + TIM */}
       <section className="relative overflow-hidden py-28">
         <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 md:px-10 lg:grid-cols-2">
-          <div className="awm-reveal relative mx-auto w-full max-w-[420px]">
+          <div className="awm-reveal relative mx-auto w-full max-w-[360px]" style={{ animation: "awm-float 11s ease-in-out infinite" }}>
             <div className="absolute inset-10 rounded-full bg-[#d6a93a]/30 blur-3xl" />
-            <img src={appMockup} alt="Alpha Wolf Goals app home screen with goals and funds" width={1024} height={1152} loading="lazy" className="relative w-full rounded-[32px]" style={{ animation: "awm-float 11s ease-in-out infinite" }} />
+            <PhoneFrame className="relative" alt="Alpha Wolf Goals app home screen showing total goal value and my goals" />
           </div>
           <div>
             <div className="awm-eyebrow awm-reveal mb-4 !text-[12px]">The app</div>
