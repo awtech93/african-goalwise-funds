@@ -3,8 +3,9 @@ import { ArrowRight, ArrowUpRight, Bot, Building2, FileCheck2, Landmark, Lock, S
 import heroInvestor from "@/assets/hero-investor.jpg";
 import appMockup from "@/assets/app-mockup.jpg";
 import goalFamily from "@/assets/goal-family.jpg";
-import goalEducation from "@/assets/goal-education.jpg";
 import goalRetirement from "@/assets/goal-retirement.jpg";
+import goalProject from "@/assets/goal-project.jpg";
+import goalEmergency from "@/assets/goal-emergency.jpg";
 import { StoreButtons } from "@/components/site/StoreButtons";
 import { Orbs } from "@/components/site/Orbs";
 import { Marquee } from "@/components/site/Marquee";
@@ -28,9 +29,10 @@ export const Route = createFileRoute("/")({
 const d = (ms: number) => ({ transitionDelay: `${ms}ms` });
 
 const GOALS = [
-  { img: goalFamily, title: "A home", fund: "Money Market & Bond Funds", horizon: "3–5 years" },
-  { img: goalEducation, title: "Education", fund: "Bond & Equity Funds", horizon: "5–10 years" },
-  { img: goalRetirement, title: "Retirement", fund: "Equity Mutual Funds", horizon: "10+ years" },
+  { img: goalProject, title: "Project Goals", horizon: "1–3 years" },
+  { img: goalFamily, title: "Children Goals", horizon: "5–10 years" },
+  { img: goalRetirement, title: "Retirement Goal", horizon: "10+ years" },
+  { img: goalEmergency, title: "Emergency Goal", horizon: "Instant access" },
 ];
 
 const FUNDS = [
@@ -121,9 +123,9 @@ function Index() {
             <div className="awm-eyebrow awm-reveal mb-4 !text-[12px]">Invest by goal</div>
             <h2 className="awm-h2 awm-reveal max-w-xl" style={d(80)}>Start with <span className="awm-italic">what matters</span>.</h2>
           </div>
-          <p className="awm-lede awm-reveal max-w-sm" style={d(160)}>Each goal gets its own horizon and fund mix.</p>
+          <p className="awm-lede awm-reveal max-w-sm" style={d(160)}>Each goal gets its own horizon and its own plan.</p>
         </div>
-        <div className="mt-12 grid gap-5 md:grid-cols-3">
+        <div className="mt-12 grid gap-5 md:grid-cols-4">
           {GOALS.map((g, i) => (
             <article key={g.title} className="awm-reveal awm-zoom group relative overflow-hidden rounded-[28px]" style={d(i * 120)}>
               <img src={g.img} alt={g.title} width={1024} height={1280} loading="lazy" className="aspect-[4/5] w-full object-cover" />
@@ -131,7 +133,7 @@ function Index() {
               <div className="absolute inset-x-0 bottom-0 p-7 text-[#f7f3ec]">
                 <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#d6a93a]">{g.horizon}</p>
                 <h3 className="mt-2 font-[family-name:var(--awm-font-display)] text-[2rem] leading-none !text-[#f7f3ec]">{g.title}</h3>
-                <p className="mt-3 flex items-center justify-between text-[14px] text-[#f7f3ec]/80">{g.fund}<ArrowUpRight className="size-5 transition-transform duration-500 group-hover:-translate-y-1 group-hover:translate-x-1" /></p>
+                <p className="mt-3 flex items-center justify-end text-[14px] text-[#f7f3ec]/80"><ArrowUpRight className="size-5 transition-transform duration-500 group-hover:-translate-y-1 group-hover:translate-x-1" /></p>
               </div>
             </article>
           ))}
