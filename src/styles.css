@@ -442,3 +442,8 @@
 .awm-live { animation: awm-pulse-dot 2.4s ease-in-out infinite; }
 @keyframes awm-draw { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }
 .awm-draw { stroke-dasharray: 400; animation: awm-draw 2.4s .6s cubic-bezier(.2,.7,.2,1) both; }
+
+/* Store buttons: slightly smaller on phones so the pair sits centered with breathing room */
+@media (max-width: 639px) {
+  .awm-btn.awm-store-btn { padding: 10px 15px; font-size: 13.5px; gap: 6px; }
+}
