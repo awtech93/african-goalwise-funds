@@ -12,8 +12,8 @@ export function StoreButtons({ variant = "primary", className }: { variant?: "pr
   const cls = cn("awm-btn", variant === "gold" ? "awm-btn-gold" : variant === "ghost" ? "awm-btn-ghost" : "awm-btn-primary");
   return (
     <div className={cn("flex w-full flex-nowrap justify-center sm:w-auto gap-2.5 sm:justify-start sm:gap-3", className)}>
-      <a href={SITE.appStore} target="_blank" rel="noreferrer" className={cn(cls, "awm-store-btn whitespace-nowrap")}><AppleIcon />App Store</a>
-      <a href={SITE.playStore} target="_blank" rel="noreferrer" className={cn(cls, "awm-store-btn whitespace-nowrap")}><PlayIcon />Google Play</a>
+      <a href={SITE.appStore} target="_blank" rel="noreferrer" className={cn(cls, "awm-store-btn whitespace-nowrap px-6 py-3 text-lg")}><AppleIcon />App Store</a>
+      <a href={SITE.playStore} target="_blank" rel="noreferrer" className={cn(cls, "awm-store-btn whitespace-nowrap px-6 py-3 text-lg")}><PlayIcon />Google Play</a>
     </div>
   );
 }
