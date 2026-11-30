@@ -1,4 +1,4 @@
-import { PhoneFrame } from "./PhoneFrame";
+import appMockupAsset from "@/assets/app-mockup-real.jpg.asset.json";
 import { StoreButtons } from "./StoreButtons";
 
 export function CtaBand() {
@@ -12,8 +12,8 @@ export function CtaBand() {
           <p className="mt-5 max-w-md text-[16px] text-[#f7f3ec]/70">Open an account in minutes. Invest from $10.</p>
           <StoreButtons variant="gold" className="mt-8" />
         </div>
-        <div className="relative mx-auto w-full max-w-[260px]" style={{ animation: "awm-float 9s ease-in-out infinite" }}>
-          <PhoneFrame alt="Alpha Wolf Goals app" />
+        <div className="relative mx-auto w-full max-w-[300px]" style={{ animation: "awm-float 9s ease-in-out infinite" }}>
+          <img src={appMockupAsset.url} alt="Alpha Wolf Goals app" width={1024} height={1152} loading="lazy" className="w-full rounded-[28px] shadow-2xl" />
         </div>
       </div>
     </section>
