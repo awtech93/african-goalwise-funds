@@ -98,7 +98,7 @@ function Index() {
             </div>
             <div className="awm-glass-strong absolute -left-6 bottom-16 w-60 p-5 md:-left-12" style={{ animation: "awm-float 10s ease-in-out infinite" }}>
               <p className="text-[12px] text-[#0b1721]/60">Education goal</p>
-              <p className="mt-1 font-[family-name:var(--awm-font-display)] text-[1.7rem] leading-none">XAF 450,000</p>
+              <p className="mt-1 font-[family-name:var(--awm-font-display)] text-[1.7rem] leading-none">$500</p>
               <svg viewBox="0 0 200 50" className="mt-3 h-10 w-full" aria-hidden>
                 <path className="awm-draw" d="M0 42 C30 38 40 30 60 32 S100 18 120 20 160 8 200 4" fill="none" stroke="#d6a93a" strokeWidth="2.5" />
               </svg>
