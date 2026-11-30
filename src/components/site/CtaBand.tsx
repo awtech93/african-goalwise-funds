@@ -12,7 +12,7 @@ export function CtaBand() {
           <p className="mt-5 max-w-md text-[16px] text-[#f7f3ec]/70">Open an account in minutes. Invest from $10.</p>
           <StoreButtons variant="gold" className="mt-8" />
         </div>
-        <div className="relative mx-auto w-full max-w-[240px]" style={{ animation: "awm-float 9s ease-in-out infinite" }}>
+        <div className="relative mx-auto w-full max-w-[240px]">
           <AppPhone className="[transform:rotate(-4deg)]" />
         </div>
       </div>
