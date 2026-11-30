@@ -2,6 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { z } from "zod";
 import { Orbs } from "@/components/site/Orbs";
+import { Mail, MapPin, Phone } from "lucide-react";
+import contactLounge from "@/assets/contact-lounge.jpg";
 import { SITE } from "@/components/site/config";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { cn } from "@/lib/utils";
@@ -63,19 +65,32 @@ function ContactPage() {
     <>
       <section className="relative overflow-hidden">
         <Orbs />
-        <div className="relative mx-auto max-w-5xl px-5 pb-12 pt-16 md:px-10 md:pt-24">
-          <div className="awm-eyebrow mb-6 !text-[12px]">Contact</div>
-          <h1 className="awm-contact-h1 awm-display">Let's <span className="awm-italic">talk</span>.</h1>
-          <div className="mt-10 grid gap-4 sm:grid-cols-3">
-            <a href={SITE.phoneHref} className="awm-glass awm-bento p-6"><p className="text-[12px] uppercase tracking-[0.16em] text-[#004f71]">Phone</p><p className="mt-3 text-[15px] font-medium">{SITE.phone}</p></a>
-            <a href={`mailto:${SITE.email}`} className="awm-glass awm-bento p-6"><p className="text-[12px] uppercase tracking-[0.16em] text-[#004f71]">Email</p><p className="mt-3 text-[15px] font-medium">{SITE.email}</p></a>
-            <div className="awm-glass p-6"><p className="text-[12px] uppercase tracking-[0.16em] text-[#004f71]">Office</p><p className="mt-3 text-[15px] font-medium">{SITE.address}</p></div>
+        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-12 pt-12 md:px-10 md:pt-20 lg:grid-cols-[1fr_1.1fr]">
+          <div>
+            <div className="awm-eyebrow awm-reveal mb-6 !text-[12px]">Contact</div>
+            <h1 className="awm-contact-h1 awm-display awm-reveal" style={{ transitionDelay: "80ms" }}>Let's talk about your <span className="awm-italic">goals</span>.</h1>
+            <p className="awm-lede awm-reveal mt-6 max-w-md" style={{ transitionDelay: "160ms" }}>Our team replies within one business day.</p>
           </div>
+          <div className="awm-reveal awm-zoom overflow-hidden rounded-[32px] shadow-[var(--awm-shadow-lg)]" style={{ transitionDelay: "200ms" }}>
+            <img src={contactLounge} alt="Alpha Wolf Goals advisory lounge" width={1536} height={1024} fetchPriority="high" className="aspect-[4/3] w-full object-cover" />
+          </div>
+        </div>
+        <div className="relative mx-auto grid max-w-6xl gap-4 px-5 pb-8 sm:grid-cols-3 md:px-10">
+          {[
+            { i: Phone, t: "Phone", v: SITE.phone, h: SITE.phoneHref },
+            { i: Mail, t: "Email", v: SITE.email, h: `mailto:${SITE.email}` },
+            { i: MapPin, t: "Office", v: SITE.address },
+          ].map(({ i: I, t, v, h }, n) => {
+            const inner = (<><span className="flex size-11 items-center justify-center rounded-2xl bg-[#004f71] text-[#f7f3ec]"><I className="size-5" /></span><p className="mt-5 text-[12px] uppercase tracking-[0.16em] text-[#004f71]">{t}</p><p className="mt-1.5 text-[15px] font-medium">{v}</p></>);
+            return h
+              ? <a key={t} href={h} className="awm-glass awm-bento awm-reveal p-6" style={{ transitionDelay: `${n * 90}ms` }}>{inner}</a>
+              : <div key={t} className="awm-glass awm-reveal p-6" style={{ transitionDelay: `${n * 90}ms` }}>{inner}</div>;
+          })}
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-5xl gap-8 px-5 pb-24 pt-8 md:grid-cols-2 md:px-10">
-        <div className="awm-glass-strong p-7 md:p-9">
+      <section className="mx-auto grid max-w-6xl gap-8 px-5 pb-24 pt-12 md:grid-cols-2 md:px-10">
+        <div className="awm-glass-strong awm-reveal p-7 md:p-9">
           <h2 className="awm-h3">Send an inquiry</h2>
           <div className="mt-6 flex flex-wrap gap-2" role="radiogroup" aria-label="Inquiry type">
             {CATEGORIES.map((c) => (
@@ -94,7 +109,7 @@ function ContactPage() {
             </form>
           )}
         </div>
-        <div>
+        <div className="awm-reveal" style={{ transitionDelay: "120ms" }}>
           <h2 className="awm-h3">Questions</h2>
           <Accordion type="single" collapsible className="mt-4">
             {FAQ.map((f, i) => (

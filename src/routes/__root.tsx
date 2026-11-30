@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import { Header } from "../components/site/Header";
 import { Footer } from "../components/site/Footer";
+import { RevealObserver } from "../components/site/RevealObserver";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
@@ -128,6 +129,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+      <RevealObserver />
       <Header />
       <main className="pt-20">
         <Outlet />
