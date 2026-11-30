@@ -67,6 +67,9 @@ function Index() {
             <p className="awm-lede awm-reveal mt-7 max-w-lg" style={d(160)}>
               Regulated mutual funds from licensed asset managers across Africa — chosen for you by a licensed investment advisor.
             </p>
+            <p className="awm-reveal mt-5 max-w-lg text-[15.5px] leading-relaxed text-[#0b1721]/65" style={d(200)}>
+              Mutual funds give you easy, diversified access to the best publicly listed companies in Africa — one investment, many holdings.
+            </p>
             <div className="awm-reveal mt-9 flex flex-wrap items-center gap-3" style={d(240)}>
               <StoreButtons />
             </div>
