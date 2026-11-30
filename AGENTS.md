@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Site structure
+- Shared marketing components live in src/components/site; store/portal links and contact details live only in src/components/site/config.ts. Why: one place to update real URLs.
+- Contact form validates with zod and opens a prefilled email to support (no stored submissions). Why: no backend yet.
