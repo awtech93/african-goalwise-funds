@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight, Bot, FileCheck2, Landmark, Lock, Scale, ShieldCheck, Smartphone, Sprout, Target, TrendingUp } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Bot, Building2, FileCheck2, Landmark, Lock, ScrollText, ShieldCheck, Smartphone, Target, TrendingUp } from "lucide-react";
 import heroInvestor from "@/assets/hero-investor.jpg";
 import appMockup from "@/assets/app-mockup.jpg";
 import goalFamily from "@/assets/goal-family.jpg";
@@ -28,16 +28,16 @@ export const Route = createFileRoute("/")({
 const d = (ms: number) => ({ transitionDelay: `${ms}ms` });
 
 const GOALS = [
-  { img: goalFamily, title: "A home", fund: "Balanced Funds", horizon: "3–5 years" },
-  { img: goalEducation, title: "Education", fund: "Balanced & Equity", horizon: "5–10 years" },
-  { img: goalRetirement, title: "Retirement", fund: "Equity Growth Funds", horizon: "10+ years" },
+  { img: goalFamily, title: "A home", fund: "Money Market & Bond Funds", horizon: "3–5 years" },
+  { img: goalEducation, title: "Education", fund: "Bond & Equity Funds", horizon: "5–10 years" },
+  { img: goalRetirement, title: "Retirement", fund: "Equity Mutual Funds", horizon: "10+ years" },
 ];
 
 const FUNDS = [
-  { icon: Landmark, name: "Money Market", note: "Capital preservation and easy access.", risk: 1 },
-  { icon: Scale, name: "Balanced", note: "Growth with a stability cushion.", risk: 2 },
-  { icon: TrendingUp, name: "Equity Growth", note: "Long-term wealth in African markets.", risk: 3 },
-  { icon: Sprout, name: "Specialized & Ethical", note: "Shariah, ESG and thematic mandates.", risk: 2 },
+  { icon: Landmark, name: "Money Market Funds", note: "Capital preservation and easy access.", risk: 1 },
+  { icon: TrendingUp, name: "Equity Mutual Funds", note: "Long-term growth in African markets.", risk: 3 },
+  { icon: ScrollText, name: "Bond Mutual Funds", note: "Steady income from government and corporate bonds.", risk: 2 },
+  { icon: Building2, name: "Real Estate Mutual Funds", note: "Property income without owning property.", risk: 2 },
 ];
 
 const STEPS = [
@@ -181,7 +181,7 @@ function Index() {
               <div className="awm-reveal ml-auto w-fit max-w-xs rounded-[20px] rounded-br-md bg-[#004f71] px-5 py-3.5 text-[14px] text-[#f7f3ec]" style={d(240)}>I want to save for university in 8 years.</div>
               <div className="awm-reveal awm-glass-strong flex max-w-sm gap-3 !rounded-[20px] !rounded-bl-md px-5 py-4 text-[14px]" style={d(400)}>
                 <Bot className="size-5 shrink-0 text-[#d6a93a]" />
-                A Balanced Fund paired with Equity Growth fits your horizon. See your monthly plan?
+                A Bond Fund paired with Equity Mutual Funds fits your horizon. See your monthly plan?
               </div>
             </div>
           </div>
