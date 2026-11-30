@@ -161,7 +161,7 @@ function Index() {
         <div className="mx-auto max-w-6xl px-5 md:px-10">
           <div className="awm-eyebrow awm-reveal mb-4 !text-[12px]">Regulated mutual funds</div>
           <h2 className="awm-h2 awm-reveal max-w-2xl" style={d(80)}>Four categories. <span className="awm-italic">One</span> standard.</h2>
-          <p className="awm-lede awm-reveal mt-6 max-w-2xl" style={d(140)}>Mutual funds give you easy, diversified access to the best publicly listed companies in Africa — one investment, many holdings.</p>
+          <p className="awm-lede awm-reveal mt-6 max-w-2xl" style={d(140)}>Mutual funds give you easy, diversified access to the best publicly listed companies in Africa — one investment, many holdings. Access regulated mutual funds from licensed asset managers across Africa — chosen for you by a licensed investment advisor.</p>
           <div className="mt-12 grid gap-5 lg:grid-cols-3">
             <div className="awm-glass-dark awm-reveal relative overflow-hidden p-9 lg:row-span-2">
               <span className="awm-orb" style={{ bottom: -120, right: -100, width: 320, height: 320, background: "radial-gradient(circle, hsl(var(--awm-gold)/0.5), transparent 70%)" }} />
