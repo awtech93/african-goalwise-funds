@@ -122,7 +122,7 @@ function Index() {
             { v: <Counter to={100} suffix="%" />, l: "Regulated mutual funds" },
             { v: <Counter to={4} />, l: "Pillar due diligence" },
             { v: "24/7", l: "TIM, your AI advisor" },
-            { v: <Counter to={10000} prefix="XAF " />, l: "To start investing" },
+            { v: <Counter to={10} prefix="$" />, l: "To start investing" },
           ].map((s, i) => (
             <div key={s.l} className="awm-reveal bg-[hsl(var(--awm-cream))] p-8" style={d(i * 90)}>
               <p className="font-[family-name:var(--awm-font-display)] text-[2.6rem] leading-none text-[#004f71]">{s.v}</p>
