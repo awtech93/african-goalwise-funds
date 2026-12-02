@@ -1,7 +1,13 @@
 import french from "./fr.json";
 
 export type Language = "en" | "fr";
+export const LANGUAGE_PREFERENCE_KEY = "awg-language";
 const translations: Readonly<Record<string, string>> = french;
+
+/** A valid explicit choice always takes priority over browser preferences. */
+export function resolveLanguage(preference: string | null, languages: readonly string[]): Language {
+  return preference === "en" || preference === "fr" ? preference : detectLanguage(languages);
+}
 
 /** Use the browser's highest-priority language; unsupported languages use English. */
 export function detectLanguage(languages: readonly string[]): Language {

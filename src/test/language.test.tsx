@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
-import { detectLanguage, translate } from "@/lib/i18n/language";
+import { detectLanguage, resolveLanguage, translate } from "@/lib/i18n/language";
 import { localizeTree } from "@/lib/i18n/LanguageProvider";
 
 describe("Browser language selection", () => {
@@ -34,5 +34,20 @@ describe("Translation boundaries", () => {
       const markup = renderToStaticMarkup(localizeTree(<a href={`/goals/${slug}`}>Home</a>, "fr"));
       expect(markup).toContain(`href="/goals/${slug}"`);
     }
+  });
+});
+
+describe("Manual language preference", () => {
+  it("uses English when manually selected in a French browser", () => {
+    expect(resolveLanguage("en", ["fr-FR"])).toBe("en");
+  });
+  it("uses French when manually selected in an English browser", () => {
+    expect(resolveLanguage("fr", ["en-US"])).toBe("fr");
+  });
+  it("uses browser detection until the visitor makes a choice", () => {
+    expect(resolveLanguage(null, ["fr-CM"])).toBe("fr");
+  });
+  it("ignores invalid saved preferences", () => {
+    expect(resolveLanguage("de", ["fr-FR"])).toBe("fr");
   });
 });

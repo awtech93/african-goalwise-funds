@@ -388,6 +388,16 @@
   box-shadow: 0 6px 20px -16px rgba(0,79,113,.25);
 }
 
+/* Language selection */
+.awm-language-switcher { display: flex; align-items: center; gap: 8px; color: hsl(var(--awm-teal)); }
+.awm-language-options { gap: 2px; padding: 3px; border: 1px solid hsl(var(--awm-border)); border-radius: 8px; background: hsl(var(--awm-surface) / .65); }
+.awm-language-options .awm-language-option { height: 32px; min-width: 36px; padding: 0 9px; border-radius: 5px; font-size: 12px; font-weight: 500; color: hsl(var(--awm-ink-muted)); background: transparent; transition: background-color .2s, color .2s; }
+.awm-language-options .awm-language-option:hover { background: hsl(var(--awm-cream-deep)); color: hsl(var(--awm-teal)); }
+.awm-language-options .awm-language-option[data-state="on"] { background: hsl(var(--awm-teal)); color: hsl(var(--awm-cream)); box-shadow: var(--awm-shadow-sm); }
+.awm-language-options .awm-language-option:focus-visible { outline: 2px solid hsl(var(--awm-gold)); outline-offset: 2px; }
+.awm-language-mobile { border-top: 1px solid hsl(var(--awm-border) / .7); color: hsl(var(--awm-ink-muted)); }
+@media (prefers-reduced-motion: reduce) { .awm-language-options .awm-language-option { transition: none; } }
+
 /* Bento card hover */
 .awm-bento {
   transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease;

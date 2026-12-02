@@ -7,3 +7,7 @@
 - [x] Translate every page, shared navigation, forms, and legal documents into French while preserving English originals.
 - [x] Detect the browser's preferred language and update document language and page metadata.
 - [x] Verify French and English navigation, form messages, and mobile layouts; test language selection.
+
+# Manual language selection
+- [x] Add a branded English/French switcher to desktop and mobile menus.
+- [x] Remember the visitor's selection over browser detection and verify navigation and reloads.

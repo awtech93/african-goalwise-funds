@@ -1,23 +1,31 @@
 import { Children, cloneElement, createContext, isValidElement, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { detectLanguage, translate, type Language } from "./language";
+import { LANGUAGE_PREFERENCE_KEY, resolveLanguage, translate, type Language } from "./language";
 
-const LanguageContext = createContext<Language>("en");
+const LanguageContext = createContext<{ language: Language; selectLanguage: (language: Language) => void }>({ language: "en", selectLanguage: () => {} });
 
 export function useLanguage() {
-  const language = useContext(LanguageContext);
-  return { language, t: (text: string) => translate(text, language) };
+  const { language, selectLanguage } = useContext(LanguageContext);
+  return { language, selectLanguage, t: (text: string) => translate(text, language) };
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   // Match the English SSR output on the first render; detection happens after hydration.
   const [language, setLanguage] = useState<Language>("en");
+  const preference = useRef<string | null>(null);
   const originals = useRef(new WeakMap<Element, { source: string; displayed: string }>());
   useEffect(() => {
-    const detect = () => setLanguage(detectLanguage(navigator.languages.length ? navigator.languages : [navigator.language]));
+    try { preference.current = window.localStorage.getItem(LANGUAGE_PREFERENCE_KEY); } catch { /* Browser storage may be disabled. */ }
+    const detect = () => setLanguage(resolveLanguage(preference.current, navigator.languages.length ? navigator.languages : [navigator.language]));
     detect();
     window.addEventListener("languagechange", detect);
     return () => window.removeEventListener("languagechange", detect);
   }, []);
+
+  const selectLanguage = (nextLanguage: Language) => {
+    preference.current = nextLanguage;
+    setLanguage(nextLanguage);
+    try { window.localStorage.setItem(LANGUAGE_PREFERENCE_KEY, nextLanguage); } catch { /* Keep the choice for this visit even without storage. */ }
+  };
 
   useEffect(() => {
     document.documentElement.lang = language;
@@ -41,7 +49,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     return () => observer.disconnect();
   }, [language]);
 
-  return <LanguageContext.Provider value={language}>{children}</LanguageContext.Provider>;
+  return <LanguageContext.Provider value={{ language, selectLanguage }}>{children}</LanguageContext.Provider>;
 }
 
 type TextProps = { children?: ReactNode; alt?: string; title?: string; placeholder?: string; "aria-label"?: string };
@@ -63,6 +71,6 @@ export function localizeTree(node: ReactNode, language: Language): ReactNode {
 
 /** A React boundary keeps the exact English copy, layout, state and interactions intact. */
 export function Localized({ children }: { children: ReactNode }) {
-  const language = useContext(LanguageContext);
+  const { language } = useContext(LanguageContext);
   return localizeTree(children, language);
 }
