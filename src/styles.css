@@ -456,7 +456,7 @@
 /* Goal detail pages inherit the awtech.org brand and shared motion system. */
 .awm-goal-page { letter-spacing: 0; }
 .awm-goal-hero { position: relative; isolation: isolate; min-height: 620px; color: hsl(var(--awm-cream)); overflow: hidden; }
-.awm-goal-hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; z-index: -2; }
+.awm-goal-hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; z-index: -2; }
 .awm-goal-hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, hsl(var(--awm-teal-deep) / .96), hsl(var(--awm-teal-deep) / .85) 36%, hsl(var(--awm-teal-deep) / .12) 78%); }
 .awm-goal-hero-content { padding-top: 30px; padding-bottom: 40px; }
 .awm-goal-back { color: hsl(var(--awm-cream) / .85); }
@@ -479,7 +479,7 @@
 .awm-goal-download .awm-goal-heading { color: hsl(var(--awm-cream)); }
 .awm-goal-download .awm-goal-kicker { color: hsl(var(--awm-gold-soft)); }
 @media (min-width: 1024px) {
-  .awm-goal-hero-image { width: 65%; left: auto; object-position: center 45%; }
+  .awm-goal-hero-image { width: 65%; left: auto; }
 }
 @media (max-width: 767px) {
   .awm-goal-hero { min-height: 640px; }
