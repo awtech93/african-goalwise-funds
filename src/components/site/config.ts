@@ -4,5 +4,5 @@ export const SITE = {
   phone: "+237 693 680 861",
   phoneHref: "tel:+237693680861",
   email: "support@alphawolfgoals.com",
-  address: "Makepe, Douala - Cameroon",
+  address: "Douala, Kigali, Nairobi, Accra, Abidjan",
 };
