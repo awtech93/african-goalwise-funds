@@ -99,8 +99,6 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
         </div>
       </section>
 
-      <CtaBand />
-
       <section className="mx-auto max-w-6xl px-5 py-16 md:px-10 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-5">
           <h2 className="awm-goal-heading awm-reveal">Life has more than one goal.</h2>
@@ -116,6 +114,7 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
         </div>
       </section>
 
+      <CtaBand />
     </div>
   )}</Localized>;
 }
