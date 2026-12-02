@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, ShieldCheck, Target } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { AppPhone } from "./AppShowcase";
+import { CtaBand } from "./CtaBand";
 import { StoreButtons } from "./StoreButtons";
 import { GOAL_PAGES, type GoalPageContent } from "./goal-content";
 
@@ -97,6 +98,8 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
           <p className="mt-8 text-xs leading-relaxed text-muted-foreground">Investments involve risk. Returns and capital are not guaranteed. Fund values can rise or fall, and withdrawal terms and fees vary by fund. Choose a plan suited to your circumstances.</p>
         </div>
       </section>
+
+      <CtaBand />
 
       <section className="mx-auto max-w-6xl px-5 py-16 md:px-10 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-5">
