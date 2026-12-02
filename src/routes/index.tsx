@@ -150,7 +150,7 @@ function Index() {
               <div className="absolute inset-x-0 bottom-0 p-7 text-[#f7f3ec]">
                 <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#d6a93a]">{g.horizon}</p>
                 <h3 className="mt-2 font-[family-name:var(--awm-font-display)] text-[2rem] leading-none !text-[#f7f3ec]">{g.title}</h3>
-                <p className="mt-3 flex items-center justify-end text-[14px] text-[#f7f3ec]/80"><ArrowUpRight className="size-5 transition-transform duration-500 group-hover:-translate-y-1 group-hover:translate-x-1" /></p>
+                <p className="mt-4 flex items-center justify-between gap-2 text-[13px] font-medium text-primary-foreground">Explore this goal<ArrowUpRight className="size-5 shrink-0 transition-transform duration-500 group-hover:-translate-y-1 group-hover:translate-x-1" /></p>
               </div>
             </Link>
           ))}
