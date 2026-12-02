@@ -137,7 +137,7 @@ function Index() {
       <section className="mx-auto max-w-6xl px-5 pb-24 md:px-10">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <div className="awm-eyebrow awm-reveal mb-4 !text-[12px]">Invest by goal</div>
+            <div className="awm-eyebrow awm-reveal mb-4 !text-[12px]">BUILD WEALTH WITH SMART GOALS</div>
             <h2 className="awm-h2 awm-reveal max-w-xl" style={d(80)}>Start with <span className="awm-italic">what matters</span>.</h2>
           </div>
           <p className="awm-lede awm-reveal max-w-sm" style={d(160)}>Each goal gets its own horizon and its own investment plan.</p>
