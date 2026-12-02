@@ -1,3 +1,4 @@
+import { Localized } from "@/lib/i18n/LanguageProvider";
 import { useEffect, useState } from "react";
 
 type TextRotatorProps = {
@@ -17,7 +18,7 @@ export function TextRotator({ statements, interval = 10000 }: TextRotatorProps) 
     return () => clearInterval(timer);
   }, [interval, statements.length]);
 
-  return (
+  return <Localized>{(
     <div>
       <div className="grid">
         {statements.map((statement, i) => (
@@ -52,5 +53,5 @@ export function TextRotator({ statements, interval = 10000 }: TextRotatorProps) 
         ))}
       </div>
     </div>
-  );
+  )}</Localized>;
 }

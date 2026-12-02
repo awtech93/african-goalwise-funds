@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
+import { useLanguage } from "@/lib/i18n/LanguageProvider";
 
 export function Counter({ to, prefix = "", suffix = "" }: { to: number; prefix?: string; suffix?: string }) {
+  const { language } = useLanguage();
   const ref = useRef<HTMLSpanElement>(null);
   const [v, setV] = useState(to);
   useEffect(() => {
@@ -22,5 +24,5 @@ export function Counter({ to, prefix = "", suffix = "" }: { to: number; prefix?:
     io.observe(el);
     return () => { io.disconnect(); cancelAnimationFrame(raf); };
   }, [to]);
-  return <span ref={ref}>{prefix}{v.toLocaleString("en-US")}{suffix}</span>;
+  return <span ref={ref}>{prefix}{v.toLocaleString(language === "fr" ? "fr-FR" : "en-US")}{suffix}</span>;
 }

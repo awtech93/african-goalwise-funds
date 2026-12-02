@@ -1,10 +1,11 @@
+import { Localized } from "@/lib/i18n/LanguageProvider";
 import { Link } from "@tanstack/react-router";
 import { Logo } from "./Logo";
 import { StoreButtons } from "./StoreButtons";
 import { SITE } from "./config";
 
 export function Footer() {
-  return (
+  return <Localized>{(
     <footer className="px-5 pb-8 md:px-10">
       <div className="awm-glass-dark mx-auto max-w-6xl p-6 sm:p-8 md:p-12">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
@@ -42,5 +43,5 @@ export function Footer() {
         </div>
       </div>
     </footer>
-  );
+  )}</Localized>;
 }

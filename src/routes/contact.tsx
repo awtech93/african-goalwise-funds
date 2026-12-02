@@ -1,3 +1,4 @@
+import { Localized, useLanguage } from "@/lib/i18n/LanguageProvider";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { z } from "zod";
@@ -39,6 +40,7 @@ const FAQ = [
 ];
 
 function ContactPage() {
+  const { t } = useLanguage();
   const [category, setCategory] = useState<(typeof CATEGORIES)[number]>("Fund Inquiries");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [sent, setSent] = useState(false);
@@ -55,13 +57,13 @@ function ContactPage() {
     }
     setErrors({});
     const d = res.data;
-    window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(`[${category}] ${d.name}`)}&body=${encodeURIComponent(`${d.message}\n\n${d.name} · ${d.email}`)}`;
+    window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(`[${t(category)}] ${d.name}`)}&body=${encodeURIComponent(`${d.message}\n\n${d.name} · ${d.email}`)}`;
     setSent(true);
   }
 
   const field = "mt-2 w-full rounded-2xl border border-[hsl(var(--awm-border))] bg-white/70 px-4 py-3 text-[15px] outline-hidden focus:border-[#004f71]";
 
-  return (
+  return <Localized>{(
     <>
       <section className="relative overflow-hidden">
         <Orbs />
@@ -122,5 +124,5 @@ function ContactPage() {
         </div>
       </section>
     </>
-  );
+  )}</Localized>;
 }

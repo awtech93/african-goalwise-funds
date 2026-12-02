@@ -35,3 +35,4 @@ use the editor.
 - Brand styles are the awtech.org `.aw-marketing`/`awm-*` CSS in src/styles.css, applied on <body>. Why: user requires the exact awtech.org system.
 - Scroll animations: add class `awm-reveal` (optional inline transitionDelay); RevealObserver in __root adds `is-visible`. Why: one global observer, no per-component hooks.
 - Goal detail pages use separate static routes with shared GoalPage layout and goal-content data. Why: each category has a shareable URL and tailored content without duplicating page design.
+- French translations live in src/lib/i18n/fr.json and render through Localized React boundaries; detect navigator.languages after hydration, with English for unsupported languages. Why: preserve exact English legal sources and existing state without runtime translation APIs or browser-dependent SSR.

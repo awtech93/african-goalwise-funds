@@ -1,3 +1,4 @@
+import { Localized } from "@/lib/i18n/LanguageProvider";
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
@@ -17,7 +18,7 @@ export function Header() {
     on(); window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
-  return (
+  return <Localized>{(
     <header className="awm-header" data-scrolled={scrolled || open}>
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-5 md:px-10">
         <Logo />
@@ -40,5 +41,5 @@ export function Header() {
         </nav>
       )}
     </header>
-  );
+  )}</Localized>;
 }

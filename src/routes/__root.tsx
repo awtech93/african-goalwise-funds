@@ -15,9 +15,11 @@ import { Footer } from "../components/site/Footer";
 import { RevealObserver } from "../components/site/RevealObserver";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { LanguageProvider, Localized } from "../lib/i18n/LanguageProvider";
 
 function NotFoundComponent() {
   return (
+    <Localized>
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
@@ -35,6 +37,7 @@ function NotFoundComponent() {
         </div>
       </div>
     </div>
+    </Localized>
   );
 }
 
@@ -46,6 +49,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   }, [error]);
 
   return (
+    <Localized>
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-xl font-semibold tracking-tight text-foreground">
@@ -73,6 +77,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
         </div>
       </div>
     </div>
+    </Localized>
   );
 }
 
@@ -117,7 +122,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body className="aw-marketing">
-        {children}
+        <LanguageProvider>{children}</LanguageProvider>
         <Scripts />
       </body>
     </html>

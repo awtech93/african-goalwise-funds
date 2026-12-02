@@ -1,3 +1,4 @@
+import { Localized, useLanguage } from "@/lib/i18n/LanguageProvider";
 import type { ReactNode } from "react";
 
 export interface LegalSection {
@@ -24,7 +25,10 @@ export const LegalDocument: (p: LegalDocumentProps) => ReactNode = ({
   sections,
   contactEmail = "legal@awtech.org",
 }) => {
-  return (
+  const { t } = useLanguage();
+  const displayTitle = t(title);
+  const displayItalic = italicWord ? t(italicWord) : "";
+  return <Localized>{(
     <>
       {/* Hero */}
       <section className="relative overflow-hidden">
@@ -52,16 +56,16 @@ export const LegalDocument: (p: LegalDocumentProps) => ReactNode = ({
         <div className="relative mx-auto max-w-5xl px-5 md:px-10 pt-20 md:pt-28 pb-14 md:pb-20">
           <div className="awm-eyebrow mb-5">{eyebrow}</div>
           <h1 className="awm-h1 awm-display" style={{ transitionDelay: "60ms" }}>
-            {italicWord ? (
+            {displayItalic && displayTitle.includes(displayItalic) ? (
               <>
-                {title.split(italicWord)[0]}
+                {displayTitle.split(displayItalic)[0]}
                 <span className="awm-italic" style={{ color: "#f0c660" }}>
-                  {italicWord}
+                  {displayItalic}
                 </span>
-                {title.split(italicWord)[1]}
+                {displayTitle.split(displayItalic)[1]}
               </>
             ) : (
-              title
+              displayTitle
             )}
           </h1>
           <p
@@ -162,6 +166,6 @@ export const LegalDocument: (p: LegalDocumentProps) => ReactNode = ({
         .legal-prose a { color: #004f71; text-decoration: underline; text-underline-offset: 3px; }
       `}</style>
     </>
-  );
+  )}</Localized>;
 };
 

@@ -1,10 +1,11 @@
+import { Localized } from "@/lib/i18n/LanguageProvider";
 import { ShieldCheck, Target, TrendingUp } from "lucide-react";
 import screen from "@/assets/app-home-screen.jpg.asset.json";
 import { cn } from "@/lib/utils";
 
 /** Sleek device built in CSS around the real app screen. */
 export function AppPhone({ className }: { className?: string }) {
-  return (
+  return <Localized>{(
     <div className={cn("relative rounded-[44px] bg-linear-to-br from-[#3a3d42] via-[#111214] to-[#000000] p-[3px] shadow-[0_50px_120px_-40px_rgba(0,79,113,0.55)]", className)}>
       <div className="rounded-[41px] bg-[#050505] p-[9px]">
         <div className="relative overflow-hidden rounded-[33px] bg-[#f2f6f8]">
@@ -13,7 +14,7 @@ export function AppPhone({ className }: { className?: string }) {
         </div>
       </div>
     </div>
-  );
+  )}</Localized>;
 }
 
 const CARDS = [
@@ -24,7 +25,7 @@ const CARDS = [
 
 /** Phone with soft rings and floating glass stats for the app section. */
 export function AppShowcase() {
-  return (
+  return <Localized>{(
     <div className="relative mx-auto w-full max-w-[460px] py-6">
       <div className="absolute inset-0 flex items-center justify-center" aria-hidden>
         <span className="absolute size-[110%] rounded-full border border-[#d6a93a]/25" />
@@ -46,5 +47,5 @@ export function AppShowcase() {
         </div>
       ))}
     </div>
-  );
+  )}</Localized>;
 }

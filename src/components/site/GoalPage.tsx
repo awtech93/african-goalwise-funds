@@ -1,3 +1,4 @@
+import { Localized } from "@/lib/i18n/LanguageProvider";
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, ShieldCheck, Target } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -6,7 +7,7 @@ import { StoreButtons } from "./StoreButtons";
 import { GOAL_PAGES, type GoalPageContent } from "./goal-content";
 
 export function GoalPage({ goal }: { goal: GoalPageContent }) {
-  return (
+  return <Localized>{(
     <div className="awm-goal-page">
       <section className="awm-goal-hero">
         <img src={goal.image} alt={goal.imageAlt} fetchPriority="high" className="awm-goal-hero-image" />
@@ -113,5 +114,5 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
       </section>
 
     </div>
-  );
+  )}</Localized>;
 }

@@ -1,3 +1,4 @@
+import { Localized } from "@/lib/i18n/LanguageProvider";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Bot, Building2, FileCheck2, Landmark, Lock, ScrollText, ShieldCheck, Smartphone, Target, TrendingUp } from "lucide-react";
 import heroInvestor from "@/assets/hero-investor.jpg";
@@ -66,7 +67,7 @@ const STEPS = [
 ];
 
 function Index() {
-  return (
+  return <Localized>{(
     <>
       {/* HERO */}
       <section className="relative overflow-hidden">
@@ -227,5 +228,5 @@ function Index() {
 
       <CtaBand />
     </>
-  );
+  )}</Localized>;
 }

@@ -1,3 +1,4 @@
+import { Localized } from "@/lib/i18n/LanguageProvider";
 import { createFileRoute } from "@tanstack/react-router";
 import { BadgeCheck, Building2, Eye, Gauge, Landmark, Lock, Scale, Target } from "lucide-react";
 import aboutBuilding from "@/assets/about-building.jpg";
@@ -29,7 +30,7 @@ const PILLARS = [
 ];
 
 function AboutPage() {
-  return (
+  return <Localized>{(
     <>
       <section className="relative overflow-hidden">
         <Orbs />
@@ -105,5 +106,5 @@ function AboutPage() {
 
       <CtaBand />
     </>
-  );
+  )}</Localized>;
 }
