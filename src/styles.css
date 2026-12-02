@@ -469,6 +469,8 @@
 .awm-insurance-menu { color: hsl(var(--awm-teal)); border-color: hsl(var(--awm-teal) / .25); background: hsl(var(--awm-surface) / .65); }
 .awm-insurance-page h1, .awm-insurance-page h2, .awm-insurance-page h3 { letter-spacing: 0; }
 .awm-insurance-hero { min-height: 570px; }
+/* Insurance hero photo is anchored to the right edge of its frame. */
+.awm-insurance-hero .awm-goal-hero-image { object-position: right center; }
 .awm-insurance-photo { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; object-position: center top; border-radius: 8px; }
 .awm-insurance-icon { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 8px; color: hsl(var(--awm-teal)); background: hsl(var(--awm-teal) / .08); }
 .awm-insurance-step { border-top: 1px solid hsl(var(--awm-border)); padding-top: 24px; }
