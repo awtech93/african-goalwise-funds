@@ -112,12 +112,6 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
         </div>
       </section>
 
-      <section className="awm-goal-download mx-auto max-w-4xl rounded-3xl px-5 py-12 text-center md:px-10 md:py-14">
-        <p className="awm-goal-kicker awm-reveal">Your next chapter</p>
-        <h2 className="awm-goal-heading awm-reveal mt-4">Make room for what matters.</h2>
-        <p className="awm-reveal mt-5 text-base">Download Alpha Wolf Goals and start your plan.</p>
-        <StoreButtons variant="gold" className="awm-reveal mt-8 sm:justify-center" />
-      </section>
     </div>
   );
 }
