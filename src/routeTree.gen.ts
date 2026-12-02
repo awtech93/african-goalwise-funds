@@ -15,6 +15,10 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CookiePolicyRouteImport } from './routes/cookie-policy'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as TermsOfServiceRouteImport } from './routes/terms-of-service'
+import { Route as GoalsChildrenRouteImport } from './routes/goals.children'
+import { Route as GoalsEmergencyRouteImport } from './routes/goals.emergency'
+import { Route as GoalsProjectRouteImport } from './routes/goals.project'
+import { Route as GoalsRetirementRouteImport } from './routes/goals.retirement'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -46,6 +50,26 @@ const TermsOfServiceRoute = TermsOfServiceRouteImport.update({
   path: '/terms-of-service',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GoalsChildrenRoute = GoalsChildrenRouteImport.update({
+  id: '/goals/children',
+  path: '/goals/children',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GoalsEmergencyRoute = GoalsEmergencyRouteImport.update({
+  id: '/goals/emergency',
+  path: '/goals/emergency',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GoalsProjectRoute = GoalsProjectRouteImport.update({
+  id: '/goals/project',
+  path: '/goals/project',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GoalsRetirementRoute = GoalsRetirementRouteImport.update({
+  id: '/goals/retirement',
+  path: '/goals/retirement',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -54,6 +78,10 @@ export interface FileRoutesByFullPath {
   '/cookie-policy': typeof CookiePolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
+  '/goals/children': typeof GoalsChildrenRoute
+  '/goals/emergency': typeof GoalsEmergencyRoute
+  '/goals/project': typeof GoalsProjectRoute
+  '/goals/retirement': typeof GoalsRetirementRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -62,6 +90,10 @@ export interface FileRoutesByTo {
   '/cookie-policy': typeof CookiePolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
+  '/goals/children': typeof GoalsChildrenRoute
+  '/goals/emergency': typeof GoalsEmergencyRoute
+  '/goals/project': typeof GoalsProjectRoute
+  '/goals/retirement': typeof GoalsRetirementRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -71,6 +103,10 @@ export interface FileRoutesById {
   '/cookie-policy': typeof CookiePolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
+  '/goals/children': typeof GoalsChildrenRoute
+  '/goals/emergency': typeof GoalsEmergencyRoute
+  '/goals/project': typeof GoalsProjectRoute
+  '/goals/retirement': typeof GoalsRetirementRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -81,6 +117,10 @@ export interface FileRouteTypes {
     | '/cookie-policy'
     | '/privacy-policy'
     | '/terms-of-service'
+    | '/goals/children'
+    | '/goals/emergency'
+    | '/goals/project'
+    | '/goals/retirement'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -89,6 +129,10 @@ export interface FileRouteTypes {
     | '/cookie-policy'
     | '/privacy-policy'
     | '/terms-of-service'
+    | '/goals/children'
+    | '/goals/emergency'
+    | '/goals/project'
+    | '/goals/retirement'
   id:
     | '__root__'
     | '/'
@@ -97,6 +141,10 @@ export interface FileRouteTypes {
     | '/cookie-policy'
     | '/privacy-policy'
     | '/terms-of-service'
+    | '/goals/children'
+    | '/goals/emergency'
+    | '/goals/project'
+    | '/goals/retirement'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -106,6 +154,10 @@ export interface RootRouteChildren {
   CookiePolicyRoute: typeof CookiePolicyRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   TermsOfServiceRoute: typeof TermsOfServiceRoute
+  GoalsChildrenRoute: typeof GoalsChildrenRoute
+  GoalsEmergencyRoute: typeof GoalsEmergencyRoute
+  GoalsProjectRoute: typeof GoalsProjectRoute
+  GoalsRetirementRoute: typeof GoalsRetirementRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -152,6 +204,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsOfServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/goals/children': {
+      id: '/goals/children'
+      path: '/goals/children'
+      fullPath: '/goals/children'
+      preLoaderRoute: typeof GoalsChildrenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/goals/emergency': {
+      id: '/goals/emergency'
+      path: '/goals/emergency'
+      fullPath: '/goals/emergency'
+      preLoaderRoute: typeof GoalsEmergencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/goals/project': {
+      id: '/goals/project'
+      path: '/goals/project'
+      fullPath: '/goals/project'
+      preLoaderRoute: typeof GoalsProjectRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/goals/retirement': {
+      id: '/goals/retirement'
+      path: '/goals/retirement'
+      fullPath: '/goals/retirement'
+      preLoaderRoute: typeof GoalsRetirementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -162,6 +242,10 @@ const rootRouteChildren: RootRouteChildren = {
   CookiePolicyRoute: CookiePolicyRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   TermsOfServiceRoute: TermsOfServiceRoute,
+  GoalsChildrenRoute: GoalsChildrenRoute,
+  GoalsEmergencyRoute: GoalsEmergencyRoute,
+  GoalsProjectRoute: GoalsProjectRoute,
+  GoalsRetirementRoute: GoalsRetirementRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

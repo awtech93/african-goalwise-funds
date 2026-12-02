@@ -30,11 +30,11 @@ export const Route = createFileRoute("/")({
 const d = (ms: number) => ({ transitionDelay: `${ms}ms` });
 
 const GOALS = [
-  { img: goalProject, title: "Project Goals", horizon: "1–3 years" },
-  { img: goalFamily, title: "Children Goals", horizon: "5–10 years" },
-  { img: goalRetirement, title: "Retirement Goal", horizon: "10+ years" },
-  { img: goalEmergency, title: "Emergency Goal", horizon: "Instant access" },
-];
+  { img: goalProject, title: "Project Goals", horizon: "1–3 years", to: "/goals/project" },
+  { img: goalFamily, title: "Children Goals", horizon: "5–10 years", to: "/goals/children" },
+  { img: goalRetirement, title: "Retirement Goal", horizon: "10+ years", to: "/goals/retirement" },
+  { img: goalEmergency, title: "Emergency Goal", horizon: "Instant access", to: "/goals/emergency" },
+] as const;
 
 const FUNDS = [
   { icon: Landmark, name: "Money Market Funds", note: "Capital preservation and easy access.", risk: 1 },
@@ -143,7 +143,7 @@ function Index() {
         </div>
         <div className="mt-12 grid gap-5 md:grid-cols-4">
           {GOALS.map((g, i) => (
-            <article key={g.title} className="awm-reveal awm-zoom group relative overflow-hidden rounded-[28px]" style={d(i * 120)}>
+            <Link key={g.title} to={g.to} aria-label={`Explore ${g.title}`} className="awm-goal-card awm-reveal awm-zoom group relative block overflow-hidden rounded-[28px]" style={d(i * 120)}>
               <img src={g.img} alt={g.title} width={1024} height={1280} loading="lazy" className="aspect-[4/5] w-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#003040]/90 via-[#003040]/20 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-7 text-[#f7f3ec]">
@@ -151,7 +151,7 @@ function Index() {
                 <h3 className="mt-2 font-[family-name:var(--awm-font-display)] text-[2rem] leading-none !text-[#f7f3ec]">{g.title}</h3>
                 <p className="mt-3 flex items-center justify-end text-[14px] text-[#f7f3ec]/80"><ArrowUpRight className="size-5 transition-transform duration-500 group-hover:-translate-y-1 group-hover:translate-x-1" /></p>
               </div>
-            </article>
+            </Link>
           ))}
         </div>
       </section>

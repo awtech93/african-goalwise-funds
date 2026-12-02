@@ -452,3 +452,41 @@
   .awm-btn.awm-store-btn { padding: 17px 29px; font-size: 17.4px; gap: 10px; }
   .awm-btn.awm-store-btn svg { width: 22px; height: 22px; }
 }
+
+/* Goal detail pages inherit the awtech.org brand and shared motion system. */
+.awm-goal-page { letter-spacing: 0; }
+.awm-goal-hero { position: relative; isolation: isolate; min-height: 620px; color: hsl(var(--awm-cream)); overflow: hidden; }
+.awm-goal-hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; z-index: -2; }
+.awm-goal-hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, hsl(var(--awm-teal-deep) / .96), hsl(var(--awm-teal-deep) / .85) 36%, hsl(var(--awm-teal-deep) / .12) 78%); }
+.awm-goal-hero-content { padding-top: 30px; padding-bottom: 40px; }
+.awm-goal-back { color: hsl(var(--awm-cream) / .85); }
+.awm-goal-back:hover { color: hsl(var(--awm-gold-soft)); }
+.awm-goal-kicker { font-family: var(--awm-font-mono); font-size: 11px; letter-spacing: 0; text-transform: uppercase; color: hsl(var(--awm-teal)); }
+.awm-goal-hero .awm-goal-kicker { color: hsl(var(--awm-gold-soft)); }
+.aw-marketing .awm-goal-title { font-size: 64px; line-height: 1.05; letter-spacing: 0; color: hsl(var(--awm-cream)); text-wrap: balance; }
+.awm-goal-tagline { font-family: var(--awm-font-display); font-style: italic; font-size: 26px; line-height: 1.25; color: hsl(var(--awm-gold-soft)); }
+.awm-goal-hero-copy { font-size: 16px; line-height: 1.7; color: hsl(var(--awm-cream) / .88); }
+.awm-goal-trust { color: hsl(var(--awm-cream) / .75); }
+.aw-marketing .awm-goal-heading { font-size: 42px; line-height: 1.12; letter-spacing: 0; text-wrap: balance; }
+.aw-marketing .awm-goal-subheading { font-size: 23px; line-height: 1.25; letter-spacing: 0; }
+.awm-goal-number { font-family: var(--awm-font-mono); font-size: 13px; color: hsl(var(--awm-teal)); }
+.awm-goal-plan { background: hsl(var(--awm-surface) / .5); border-block: 1px solid hsl(var(--awm-border) / .6); }
+.awm-goal-note { border-left: 2px solid hsl(var(--awm-gold)); padding-left: 20px; font-size: 15px; line-height: 1.7; color: hsl(var(--awm-teal)); }
+.awm-goal-related { display: block; overflow: hidden; border: 1px solid hsl(var(--awm-border)); border-radius: var(--awm-radius); background: hsl(var(--awm-surface) / .65); transition: box-shadow .3s; }
+.awm-goal-related:hover { box-shadow: var(--awm-shadow-md); }
+.awm-goal-card:focus-visible, .awm-goal-related:focus-visible, .awm-goal-back:focus-visible { outline: 3px solid hsl(var(--awm-gold)); outline-offset: 4px; }
+.awm-goal-download { background: hsl(var(--awm-teal-deep)); color: hsl(var(--awm-cream) / .85); }
+.awm-goal-download .awm-goal-heading { color: hsl(var(--awm-cream)); }
+.awm-goal-download .awm-goal-kicker { color: hsl(var(--awm-gold-soft)); }
+@media (min-width: 1024px) {
+  .awm-goal-hero-image { width: 65%; left: auto; object-position: center 45%; }
+}
+@media (max-width: 767px) {
+  .awm-goal-hero { min-height: 640px; }
+  .awm-goal-hero-image { object-position: 65% center; }
+  .awm-goal-hero-shade { background: linear-gradient(90deg, hsl(var(--awm-teal-deep) / .94), hsl(var(--awm-teal-deep) / .65)), linear-gradient(0deg, hsl(var(--awm-teal-deep) / .55), transparent 65%); }
+  .aw-marketing .awm-goal-title { font-size: 44px; }
+  .awm-goal-tagline { font-size: 24px; }
+  .aw-marketing .awm-goal-heading { font-size: 32px; }
+  .awm-goal-trust { max-width: 300px; line-height: 1.6; }
+}
