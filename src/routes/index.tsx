@@ -141,7 +141,7 @@ function Index() {
           </div>
           <p className="awm-lede awm-reveal max-w-sm" style={d(160)}>Each goal gets its own horizon and its own investment plan.</p>
         </div>
-        <div className="mt-12 grid gap-5 md:grid-cols-4">
+        <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {GOALS.map((g, i) => (
             <article key={g.title} className="awm-reveal awm-zoom group relative overflow-hidden rounded-[28px]" style={d(i * 120)}>
               <img src={g.img} alt={g.title} width={1024} height={1280} loading="lazy" className="aspect-[4/5] w-full object-cover" />
