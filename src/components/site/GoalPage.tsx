@@ -63,7 +63,7 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
           <div>
             <p className="awm-goal-kicker awm-reveal">Getting started</p>
             <h2 className="awm-goal-heading awm-reveal mt-4">A goal today.<br /><span className="awm-italic">A habit for life.</span></h2>
-            <p className="awm-reveal mt-6 text-[15px] leading-relaxed text-muted-foreground">Alpha Wolf Goals is a service of Alpha Wolf Technologies Inc., a licensed investment advisor offering exclusively regulated mutual funds from licensed asset managers across Africa.</p>
+            <p className="awm-reveal mt-6 text-[15px] leading-relaxed text-muted-foreground">Set a goal, follow your progress, and invest steadily toward what matters most. Alpha Wolf Goals is a service of Alpha Wolf Technologies Inc., a licensed investment advisor offering regulated mutual funds across Africa.</p>
           </div>
           <ol className="divide-y divide-border">
             {[
