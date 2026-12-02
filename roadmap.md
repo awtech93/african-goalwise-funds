@@ -19,3 +19,7 @@
 # Insurance page
 - [x] Add an illustrated health and term life insurance page explaining protection within wealth plans, in English and French.
 - [x] Add header access and verify navigation, images, FAQs, and layouts.
+
+# Insurance menu and About Us
+- [x] Make Insurance a regular menu link immediately after Home on desktop and mobile.
+- [x] Add illustrated insurance information to About Us in English and French and verify navigation and layouts.

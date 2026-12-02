@@ -1,18 +1,20 @@
 import { Localized } from "@/lib/i18n/LanguageProvider";
-import { createFileRoute } from "@tanstack/react-router";
-import { BadgeCheck, Building2, Eye, Gauge, Landmark, Lock, Scale, Target } from "lucide-react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight, BadgeCheck, Building2, Eye, Gauge, HeartPulse, Landmark, Lock, Scale, ShieldCheck, Target } from "lucide-react";
 import aboutBuilding from "@/assets/about-building.jpg";
 import contactLounge from "@/assets/contact-lounge.jpg";
 import { Orbs } from "@/components/site/Orbs";
 import { CtaBand } from "@/components/site/CtaBand";
+import { Button } from "@/components/ui/button";
+import insuranceFamily from "@/assets/insurance-family.jpg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About Us — Alpha Wolf Goals" },
-      { name: "description", content: "A service of Alpha Wolf Technologies Inc., a licensed investment advisor offering regulated mutual funds across Africa." },
+      { name: "description", content: "Discover Alpha Wolf Goals, a service of Alpha Wolf Technologies Inc., a licensed investment advisor, combining regulated mutual fund investing with health and term life insurance protection." },
       { property: "og:title", content: "About Alpha Wolf Goals" },
-      { property: "og:description", content: "Institutional discipline, fiduciary duty, regulated funds." },
+      { property: "og:description", content: "Goal-based investing in regulated mutual funds, complemented by health and term life insurance." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -37,7 +39,7 @@ function AboutPage() {
         <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-12 md:px-10 md:pt-20">
           <div className="awm-eyebrow awm-reveal mb-6 !text-[12px]">About us</div>
           <h1 className="awm-h1 awm-reveal max-w-4xl" style={d(80)}>Institutional discipline, made <span className="awm-italic">personal</span>.</h1>
-          <p className="awm-lede awm-reveal mt-7 max-w-xl" style={d(160)}>Alpha Wolf Goals is a goal-based investment service from Alpha Wolf Technologies Inc., a licensed investment advisor, offering regulated mutual funds across Africa, each matched to its own horizon, target and risk profile.</p>
+          <p className="awm-lede awm-reveal mt-7 max-w-xl" style={d(160)}>Alpha Wolf Goals is a service of Alpha Wolf Technologies Inc., a licensed investment advisor. We combine goal-based investing in regulated mutual funds across Africa with health and term life insurance to help you build and protect your wealth.</p>
           <div className="awm-reveal awm-zoom mt-14 overflow-hidden rounded-[32px] shadow-[var(--awm-shadow-lg)]" style={d(240)}>
             <img src={aboutBuilding} alt="Modern office building at golden hour" width={1536} height={1024} fetchPriority="high" className="aspect-[21/9] w-full object-cover" />
           </div>
@@ -70,6 +72,29 @@ function AboutPage() {
               <h3 className="mt-5 font-[family-name:var(--awm-font-display)] text-[1.8rem] leading-[1.1] !text-[#f7f3ec]">Independent custody.</h3>
               <p className="mt-2 text-[14.5px] text-[#f7f3ec]/75">Assets are held by independent custodians, segregated from managers and from us.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="awm-goal-plan py-16 md:py-24">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1fr_1.4fr] md:px-10 lg:gap-16">
+          <img src={insuranceFamily.url} alt="An African family enjoying a walk together in a green park" loading="lazy" className="awm-insurance-photo awm-reveal" />
+          <div className="awm-reveal">
+            <p className="awm-goal-kicker">Investing & protection</p>
+            <h2 className="awm-goal-heading mt-4">Build wealth. Protect what matters.</h2>
+            <p className="mt-5 text-base leading-relaxed text-muted-foreground">Investments help you pursue your goals. Insurance helps manage the financial impact of unexpected events, so your savings and the people who rely on you have another layer of protection.</p>
+            <div className="mt-7 space-y-6">
+              <article className="flex gap-4 border-t border-border pt-5">
+                <HeartPulse className="mt-1 size-6 shrink-0 text-primary" />
+                <div><h3 className="awm-goal-subheading">Health insurance</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">Helps with eligible medical costs, reducing the pressure to draw on money set aside for your goals.</p></div>
+              </article>
+              <article className="flex gap-4 border-t border-border pt-5">
+                <ShieldCheck className="mt-1 size-6 shrink-0 text-primary" />
+                <div><h3 className="awm-goal-subheading">Term life insurance</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">Provides a death benefit to designated beneficiaries for a covered death during the policy term, helping support their financial future.</p></div>
+              </article>
+            </div>
+            <p className="mt-6 text-xs leading-relaxed text-muted-foreground">Insurance complements saving and investing; it does not generate investment returns. Cover depends on the insurer and policy terms.</p>
+            <Button asChild variant="link" className="mt-5 h-auto px-0 text-primary"><Link to="/insurance">Explore insurance<ArrowRight /></Link></Button>
           </div>
         </div>
       </section>
