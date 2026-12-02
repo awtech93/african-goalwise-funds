@@ -141,7 +141,7 @@ function Index() {
           </div>
           <p className="awm-lede awm-reveal max-w-sm" style={d(160)}>Each goal gets its own horizon and its own investment plan.</p>
         </div>
-        <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-5 md:grid-cols-4">
           {GOALS.map((g, i) => (
             <article key={g.title} className="awm-reveal awm-zoom group relative overflow-hidden rounded-[28px]" style={d(i * 120)}>
               <img src={g.img} alt={g.title} width={1024} height={1280} loading="lazy" className="aspect-[4/5] w-full object-cover" />
@@ -162,8 +162,8 @@ function Index() {
           <div className="awm-eyebrow awm-reveal mb-4 !text-[12px]">Regulated mutual funds</div>
           <h2 className="awm-h2 awm-reveal max-w-2xl" style={d(80)}>Four categories. <span className="awm-italic">One</span> standard.</h2>
           <p className="awm-lede awm-reveal mt-6 max-w-2xl" style={d(140)}>Mutual funds give you easy, diversified access to the best publicly listed companies in Africa — one investment, many holdings. Access regulated mutual funds from licensed asset managers across Africa — chosen for you by a licensed investment advisor.</p>
-          <div className="mt-12 grid gap-5 lg:grid-cols-3">
-            <div className="awm-glass-dark awm-reveal relative overflow-hidden p-9 lg:row-span-2">
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <div className="awm-glass-dark awm-reveal relative overflow-hidden p-9 md:col-span-2 lg:col-span-1 lg:row-span-2">
               <span className="awm-orb" style={{ bottom: -120, right: -100, width: 320, height: 320, background: "radial-gradient(circle, hsl(var(--awm-gold)/0.5), transparent 70%)" }} />
               <ShieldCheck className="size-9 text-[#d6a93a]" />
               <h3 className="mt-8 font-[family-name:var(--awm-font-display)] text-[2.2rem] leading-[1.05] !text-[#f7f3ec]">Only licensed asset managers.</h3>
