@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CookiePolicyRouteImport } from './routes/cookie-policy'
 import { Route as InsuranceRouteImport } from './routes/insurance'
+import { Route as LoansRouteImport } from './routes/loans'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as TermsOfServiceRouteImport } from './routes/terms-of-service'
 import { Route as FundsBondRouteImport } from './routes/funds.bond'
@@ -48,6 +49,11 @@ const CookiePolicyRoute = CookiePolicyRouteImport.update({
 const InsuranceRoute = InsuranceRouteImport.update({
   id: '/insurance',
   path: '/insurance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoansRoute = LoansRouteImport.update({
+  id: '/loans',
+  path: '/loans',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
@@ -107,6 +113,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/cookie-policy': typeof CookiePolicyRoute
   '/insurance': typeof InsuranceRoute
+  '/loans': typeof LoansRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/funds/bond': typeof FundsBondRoute
@@ -124,6 +131,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/cookie-policy': typeof CookiePolicyRoute
   '/insurance': typeof InsuranceRoute
+  '/loans': typeof LoansRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/funds/bond': typeof FundsBondRoute
@@ -142,6 +150,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/cookie-policy': typeof CookiePolicyRoute
   '/insurance': typeof InsuranceRoute
+  '/loans': typeof LoansRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/funds/bond': typeof FundsBondRoute
@@ -161,6 +170,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cookie-policy'
     | '/insurance'
+    | '/loans'
     | '/privacy-policy'
     | '/terms-of-service'
     | '/funds/bond'
@@ -178,6 +188,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cookie-policy'
     | '/insurance'
+    | '/loans'
     | '/privacy-policy'
     | '/terms-of-service'
     | '/funds/bond'
@@ -195,6 +206,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cookie-policy'
     | '/insurance'
+    | '/loans'
     | '/privacy-policy'
     | '/terms-of-service'
     | '/funds/bond'
@@ -213,6 +225,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   CookiePolicyRoute: typeof CookiePolicyRoute
   InsuranceRoute: typeof InsuranceRoute
+  LoansRoute: typeof LoansRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   TermsOfServiceRoute: typeof TermsOfServiceRoute
   FundsBondRoute: typeof FundsBondRoute
@@ -260,6 +273,13 @@ declare module '@tanstack/react-router' {
       path: '/insurance'
       fullPath: '/insurance'
       preLoaderRoute: typeof InsuranceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/loans': {
+      id: '/loans'
+      path: '/loans'
+      fullPath: '/loans'
+      preLoaderRoute: typeof LoansRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy-policy': {
@@ -341,6 +361,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   CookiePolicyRoute: CookiePolicyRoute,
   InsuranceRoute: InsuranceRoute,
+  LoansRoute: LoansRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   TermsOfServiceRoute: TermsOfServiceRoute,
   FundsBondRoute: FundsBondRoute,

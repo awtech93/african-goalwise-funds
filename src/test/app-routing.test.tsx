@@ -17,6 +17,7 @@ describe("App routing", () => {
 
   it.each([
     "/insurance",
+    "/loans",
     "/funds/money-market",
     "/funds/equity",
     "/funds/bond",

@@ -23,3 +23,4 @@
 # Insurance menu and About Us
 - [x] Make Insurance a regular menu link immediately after Home on desktop and mobile.
 - [x] Add illustrated insurance information to About Us in English and French and verify navigation and layouts.
+- [x] Goal-backed loans page, header link after Insurance, About Us section

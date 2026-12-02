@@ -1,18 +1,19 @@
 import { Localized } from "@/lib/i18n/LanguageProvider";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BadgeCheck, Building2, Eye, Gauge, HeartPulse, Landmark, Lock, Scale, ShieldCheck, Target } from "lucide-react";
+import { ArrowRight, BadgeCheck, Building2, Eye, Gauge, HeartPulse, Landmark, Wallet, Lock, Scale, ShieldCheck, Target } from "lucide-react";
 import aboutBuilding from "@/assets/about-building.jpg";
 import contactLounge from "@/assets/contact-lounge.jpg";
 import { Orbs } from "@/components/site/Orbs";
 import { CtaBand } from "@/components/site/CtaBand";
 import { Button } from "@/components/ui/button";
 import insuranceFamily from "@/assets/insurance-family.jpg.asset.json";
+import loanHero from "@/assets/loan-hero.jpg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About Us — Alpha Wolf Goals" },
-      { name: "description", content: "Discover Alpha Wolf Goals, a service of Alpha Wolf Technologies Inc., a licensed investment advisor, combining regulated mutual fund investing with health and term life insurance protection." },
+      { name: "description", content: "Discover Alpha Wolf Goals, a service of Alpha Wolf Technologies Inc., a licensed investment advisor, combining regulated mutual fund investing with health and term life insurance protection and goal-backed loans." },
       { property: "og:title", content: "About Alpha Wolf Goals" },
       { property: "og:description", content: "Goal-based investing in regulated mutual funds, complemented by health and term life insurance." },
       { property: "og:type", content: "website" },
@@ -96,6 +97,23 @@ function AboutPage() {
             <p className="mt-6 text-xs leading-relaxed text-muted-foreground">Insurance complements saving and investing; it does not generate investment returns. Cover depends on the insurer and policy terms.</p>
             <Button asChild variant="link" className="mt-5 h-auto px-0 text-primary"><Link to="/insurance">Explore insurance<ArrowRight /></Link></Button>
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-16 md:px-10 md:py-24">
+        <div className="grid items-center gap-10 md:grid-cols-[1.4fr_1fr] lg:gap-16">
+          <div className="awm-reveal">
+            <p className="awm-goal-kicker">Flexible access</p>
+            <h2 className="awm-goal-heading mt-4">Borrow without breaking your goals.</h2>
+            <p className="mt-5 text-base leading-relaxed text-muted-foreground">With goal-backed loans, you can borrow against your goal investments as collateral instead of selling them. Rates are affordable, funds are available immediately, and your long-term goals keep growing.</p>
+            <article className="mt-7 flex gap-4 border-t border-border pt-5">
+              <Wallet className="mt-1 size-6 shrink-0 text-primary" />
+              <div><h3 className="awm-goal-subheading">Goal-backed loans</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">Cover urgent needs while your investments stay invested and keep compounding.</p></div>
+            </article>
+            <p className="mt-6 text-xs leading-relaxed text-muted-foreground">Loans are subject to approval and to the applicable rate, collateral and repayment terms.</p>
+            <Button asChild variant="link" className="mt-5 h-auto px-0 text-primary"><Link to="/loans">Explore loans<ArrowRight /></Link></Button>
+          </div>
+          <img src={loanHero.url} alt="A woman reviewing her goals on her smartphone at home" loading="lazy" className="awm-insurance-photo awm-reveal" />
         </div>
       </section>
 

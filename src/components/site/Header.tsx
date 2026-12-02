@@ -9,6 +9,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 const NAV = [
   { to: "/", label: "Home" },
   { to: "/insurance", label: "Insurance" },
+  { to: "/loans", label: "Loans" },
   { to: "/about", label: "About Us" },
   { to: "/contact", label: "Contact" },
 ] as const;
