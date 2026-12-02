@@ -82,7 +82,7 @@ function LoansPage() {
         ["How quickly do I get the funds?", "Once your loan is approved, the funds are made available to you immediately."],
       ].map(([q, a], index) => <AccordionItem key={q} value={`loan-${index}`}><AccordionTrigger className="py-5 text-left text-base">{q}</AccordionTrigger><AccordionContent className="text-sm leading-relaxed text-muted-foreground">{a}</AccordionContent></AccordionItem>)}</Accordion>
     </section>
-    <p className="mx-auto max-w-6xl px-5 py-8 text-xs leading-relaxed text-muted-foreground md:px-10">General information. Loans are subject to approval and to the applicable rate, collateral and repayment terms. Illustrative photographs.</p>
+    <p className="mx-auto max-w-6xl px-5 py-8 text-xs leading-relaxed text-muted-foreground md:px-10">General information. Loans are subject to approval and to the applicable rate, collateral and repayment terms.</p>
     <CtaBand />
   </div></Localized>;
 }

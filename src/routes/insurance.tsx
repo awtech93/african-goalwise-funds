@@ -90,7 +90,7 @@ function InsurancePage() {
         ["Do I still need an emergency fund?", "Yes. Keep accessible savings for urgent expenses, costs outside your policy and the time it may take to settle a claim. Insurance complements that reserve rather than replacing it."],
       ].map(([q, a], index) => <AccordionItem key={q} value={`insurance-${index}`}><AccordionTrigger className="py-5 text-left text-base">{q}</AccordionTrigger><AccordionContent className="text-sm leading-relaxed text-muted-foreground">{a}</AccordionContent></AccordionItem>)}</Accordion>
     </div></section>
-    <p className="mx-auto max-w-6xl px-5 py-8 text-xs leading-relaxed text-muted-foreground md:px-10">General information, not a quotation or a promise of cover. Availability, acceptance, premiums and benefits depend on the insurer and the specific policy. Illustrative photographs.</p>
+    <p className="mx-auto max-w-6xl px-5 py-8 text-xs leading-relaxed text-muted-foreground md:px-10">General information, not a quotation or a promise of cover. Availability, acceptance, premiums and benefits depend on the insurer and the specific policy.</p>
     <CtaBand />
   </div></Localized>;
 }
