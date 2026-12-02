@@ -16,3 +16,6 @@
 - [x] Create four illustrated fund pages explaining how they work, risks, characteristics, and goal suitability in English and French.
 - [x] Link every homepage fund card to its page with a visible learn-more indication.
 - [x] Verify navigation, images, FAQs, and phone/tablet/desktop layouts.
+# Insurance page
+- [x] Add an illustrated health and term life insurance page explaining protection within wealth plans, in English and French.
+- [x] Add header access and verify navigation, images, FAQs, and layouts.

@@ -16,11 +16,12 @@ describe("App routing", () => {
   });
 
   it.each([
+    "/insurance",
     "/funds/money-market",
     "/funds/equity",
     "/funds/bond",
     "/funds/real-estate",
-  ])("matches the dedicated mutual fund page at %s", (path) => {
+  ])("matches the dedicated product page at %s", (path) => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
     expect(router.matchRoutes(path).at(-1)?.routeId).toBe(path);
   });

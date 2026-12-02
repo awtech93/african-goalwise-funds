@@ -466,6 +466,13 @@
 /* Goal detail pages inherit the awtech.org brand and shared motion system. */
 .awm-goal-page { letter-spacing: 0; }
 .awm-fund-card:focus-visible, .awm-fund-goal-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.awm-insurance-menu { color: hsl(var(--awm-teal)); border-color: hsl(var(--awm-teal) / .25); background: hsl(var(--awm-surface) / .65); }
+.awm-insurance-page h1, .awm-insurance-page h2, .awm-insurance-page h3 { letter-spacing: 0; }
+.awm-insurance-hero { min-height: 570px; }
+.awm-insurance-photo { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; object-position: center top; border-radius: 8px; }
+.awm-insurance-icon { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 8px; color: hsl(var(--awm-teal)); background: hsl(var(--awm-teal) / .08); }
+.awm-insurance-step { border-top: 1px solid hsl(var(--awm-border)); padding-top: 24px; }
+@media (max-width: 767px) { .awm-insurance-hero { min-height: 570px; } }
 .awm-fund-page h1, .awm-fund-page h2, .awm-fund-page h3 { letter-spacing: 0; }
 .awm-fund-hero { min-height: 570px; background: hsl(var(--awm-teal-deep)); }
 .aw-marketing .awm-fund-hero .awm-goal-title { font-size: 56px; }
