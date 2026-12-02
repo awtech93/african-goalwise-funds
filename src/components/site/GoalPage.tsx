@@ -41,7 +41,7 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
       </section>
 
       <section className="awm-goal-plan py-16 md:py-24">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 md:px-10 lg:grid-cols-[1.2fr_1fr]">
+        <div className="mx-auto grid max-w-6xl items-center gap-8 px-5 md:grid-cols-[2fr_1fr] md:px-10 md:gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-12">
           <div>
             <p className="awm-goal-kicker awm-reveal">A plan with purpose</p>
             <h2 className="awm-goal-heading awm-reveal mt-4">{goal.insightTitle}</h2>
