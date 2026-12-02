@@ -22,7 +22,7 @@ export const Route = createFileRoute("/insurance")({
 function InsurancePage() {
   return <Localized><div className="awm-goal-page awm-insurance-page">
     <section className="awm-goal-hero awm-insurance-hero">
-      <img src={family.url} alt="An African family enjoying a walk together in a green park" fetchPriority="high" className="awm-goal-hero-image" />
+      <img src={family.url} alt="An African family enjoying a walk together in a green park" fetchPriority="high" className="awm-goal-hero-image object-right max-md:object-right" />
       <div className="awm-goal-hero-shade" />
       <div className="awm-goal-hero-content mx-auto max-w-6xl px-5 md:px-10">
         <p className="awm-goal-kicker mt-5 flex items-center gap-2"><ShieldCheck className="size-4" />Health & term life insurance</p>
