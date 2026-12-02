@@ -11,3 +11,8 @@
 # Manual language selection
 - [x] Add a branded English/French switcher to desktop and mobile menus.
 - [x] Remember the visitor's selection over browser detection and verify navigation and reloads.
+
+# Mutual fund category pages
+- [x] Create four illustrated fund pages explaining how they work, risks, characteristics, and goal suitability in English and French.
+- [x] Link every homepage fund card to its page with a visible learn-more indication.
+- [x] Verify navigation, images, FAQs, and phone/tablet/desktop layouts.

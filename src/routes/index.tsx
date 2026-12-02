@@ -38,11 +38,11 @@ const GOALS = [
 ] as const;
 
 const FUNDS = [
-  { icon: Landmark, name: "Money Market Funds", note: "Capital preservation and easy access.", risk: 1 },
-  { icon: TrendingUp, name: "Equity Mutual Funds", note: "Long-term growth in African markets.", risk: 3 },
-  { icon: ScrollText, name: "Bond Mutual Funds", note: "Steady income from government and corporate bonds.", risk: 2 },
-  { icon: Building2, name: "Real Estate Mutual Funds", note: "Property income without owning property.", risk: 2 },
-];
+  { icon: Landmark, name: "Money Market Funds", note: "Capital preservation and easy access.", risk: 1, to: "/funds/money-market" },
+  { icon: TrendingUp, name: "Equity Mutual Funds", note: "Long-term growth in African markets.", risk: 3, to: "/funds/equity" },
+  { icon: ScrollText, name: "Bond Mutual Funds", note: "Steady income from government and corporate bonds.", risk: 2, to: "/funds/bond" },
+  { icon: Building2, name: "Real Estate Mutual Funds", note: "Property income without owning property.", risk: 2, to: "/funds/real-estate" },
+] as const;
 
 const HERO_STATEMENTS = [
   {
@@ -172,16 +172,17 @@ function Index() {
               <Link to="/about" className="mt-10 inline-flex items-center gap-2 text-[14px] font-medium text-[#f0c660]">How we select <ArrowRight className="size-4" /></Link>
             </div>
             {FUNDS.map((f, i) => (
-              <div key={f.name} className="awm-glass awm-bento awm-reveal p-8" style={d(i * 90)}>
+              <Link key={f.name} to={f.to} aria-label={`Explore ${f.name}`} className="awm-glass awm-bento awm-reveal awm-fund-card group flex flex-col p-8" style={d(i * 90)}>
                 <div className="flex items-center justify-between">
-                  <span className="flex size-12 items-center justify-center rounded-2xl bg-[hsl(var(--awm-cream-deep))] text-[#004f71]"><f.icon className="size-5" /></span>
+                  <span className="flex size-12 items-center justify-center rounded-2xl bg-secondary text-primary"><f.icon className="size-5" /></span>
                   <div className="flex gap-1" aria-label={`Risk level ${f.risk} of 3`}>
-                    {[1, 2, 3].map((n) => <span key={n} className={`h-1.5 w-5 rounded-full ${n <= f.risk ? "bg-[#d6a93a]" : "bg-[hsl(var(--awm-border))]"}`} />)}
+                    {[1, 2, 3].map((n) => <span key={n} className={`h-1.5 w-5 rounded-full ${n <= f.risk ? "bg-accent" : "bg-border"}`} />)}
                   </div>
                 </div>
                 <h3 className="awm-h3 mt-8">{f.name}</h3>
-                <p className="mt-2 text-[14.5px] text-[#0b1721]/60">{f.note}</p>
-              </div>
+                <p className="mt-2 text-[14.5px] text-muted-foreground">{f.note}</p>
+                <p className="mt-auto flex items-center justify-between gap-3 pt-7 text-sm font-medium text-primary">Explore this fund<ArrowUpRight className="size-5 shrink-0 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" /></p>
+              </Link>
             ))}
           </div>
         </div>

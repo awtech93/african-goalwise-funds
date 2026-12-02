@@ -15,6 +15,10 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CookiePolicyRouteImport } from './routes/cookie-policy'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as TermsOfServiceRouteImport } from './routes/terms-of-service'
+import { Route as FundsBondRouteImport } from './routes/funds.bond'
+import { Route as FundsEquityRouteImport } from './routes/funds.equity'
+import { Route as FundsMoneyMarketRouteImport } from './routes/funds.money-market'
+import { Route as FundsRealEstateRouteImport } from './routes/funds.real-estate'
 import { Route as GoalsChildrenRouteImport } from './routes/goals.children'
 import { Route as GoalsEmergencyRouteImport } from './routes/goals.emergency'
 import { Route as GoalsProjectRouteImport } from './routes/goals.project'
@@ -50,6 +54,26 @@ const TermsOfServiceRoute = TermsOfServiceRouteImport.update({
   path: '/terms-of-service',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FundsBondRoute = FundsBondRouteImport.update({
+  id: '/funds/bond',
+  path: '/funds/bond',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FundsEquityRoute = FundsEquityRouteImport.update({
+  id: '/funds/equity',
+  path: '/funds/equity',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FundsMoneyMarketRoute = FundsMoneyMarketRouteImport.update({
+  id: '/funds/money-market',
+  path: '/funds/money-market',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FundsRealEstateRoute = FundsRealEstateRouteImport.update({
+  id: '/funds/real-estate',
+  path: '/funds/real-estate',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GoalsChildrenRoute = GoalsChildrenRouteImport.update({
   id: '/goals/children',
   path: '/goals/children',
@@ -78,6 +102,10 @@ export interface FileRoutesByFullPath {
   '/cookie-policy': typeof CookiePolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
+  '/funds/bond': typeof FundsBondRoute
+  '/funds/equity': typeof FundsEquityRoute
+  '/funds/money-market': typeof FundsMoneyMarketRoute
+  '/funds/real-estate': typeof FundsRealEstateRoute
   '/goals/children': typeof GoalsChildrenRoute
   '/goals/emergency': typeof GoalsEmergencyRoute
   '/goals/project': typeof GoalsProjectRoute
@@ -90,6 +118,10 @@ export interface FileRoutesByTo {
   '/cookie-policy': typeof CookiePolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
+  '/funds/bond': typeof FundsBondRoute
+  '/funds/equity': typeof FundsEquityRoute
+  '/funds/money-market': typeof FundsMoneyMarketRoute
+  '/funds/real-estate': typeof FundsRealEstateRoute
   '/goals/children': typeof GoalsChildrenRoute
   '/goals/emergency': typeof GoalsEmergencyRoute
   '/goals/project': typeof GoalsProjectRoute
@@ -103,6 +135,10 @@ export interface FileRoutesById {
   '/cookie-policy': typeof CookiePolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms-of-service': typeof TermsOfServiceRoute
+  '/funds/bond': typeof FundsBondRoute
+  '/funds/equity': typeof FundsEquityRoute
+  '/funds/money-market': typeof FundsMoneyMarketRoute
+  '/funds/real-estate': typeof FundsRealEstateRoute
   '/goals/children': typeof GoalsChildrenRoute
   '/goals/emergency': typeof GoalsEmergencyRoute
   '/goals/project': typeof GoalsProjectRoute
@@ -117,6 +153,10 @@ export interface FileRouteTypes {
     | '/cookie-policy'
     | '/privacy-policy'
     | '/terms-of-service'
+    | '/funds/bond'
+    | '/funds/equity'
+    | '/funds/money-market'
+    | '/funds/real-estate'
     | '/goals/children'
     | '/goals/emergency'
     | '/goals/project'
@@ -129,6 +169,10 @@ export interface FileRouteTypes {
     | '/cookie-policy'
     | '/privacy-policy'
     | '/terms-of-service'
+    | '/funds/bond'
+    | '/funds/equity'
+    | '/funds/money-market'
+    | '/funds/real-estate'
     | '/goals/children'
     | '/goals/emergency'
     | '/goals/project'
@@ -141,6 +185,10 @@ export interface FileRouteTypes {
     | '/cookie-policy'
     | '/privacy-policy'
     | '/terms-of-service'
+    | '/funds/bond'
+    | '/funds/equity'
+    | '/funds/money-market'
+    | '/funds/real-estate'
     | '/goals/children'
     | '/goals/emergency'
     | '/goals/project'
@@ -154,6 +202,10 @@ export interface RootRouteChildren {
   CookiePolicyRoute: typeof CookiePolicyRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   TermsOfServiceRoute: typeof TermsOfServiceRoute
+  FundsBondRoute: typeof FundsBondRoute
+  FundsEquityRoute: typeof FundsEquityRoute
+  FundsMoneyMarketRoute: typeof FundsMoneyMarketRoute
+  FundsRealEstateRoute: typeof FundsRealEstateRoute
   GoalsChildrenRoute: typeof GoalsChildrenRoute
   GoalsEmergencyRoute: typeof GoalsEmergencyRoute
   GoalsProjectRoute: typeof GoalsProjectRoute
@@ -204,6 +256,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsOfServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/funds/bond': {
+      id: '/funds/bond'
+      path: '/funds/bond'
+      fullPath: '/funds/bond'
+      preLoaderRoute: typeof FundsBondRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/funds/equity': {
+      id: '/funds/equity'
+      path: '/funds/equity'
+      fullPath: '/funds/equity'
+      preLoaderRoute: typeof FundsEquityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/funds/money-market': {
+      id: '/funds/money-market'
+      path: '/funds/money-market'
+      fullPath: '/funds/money-market'
+      preLoaderRoute: typeof FundsMoneyMarketRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/funds/real-estate': {
+      id: '/funds/real-estate'
+      path: '/funds/real-estate'
+      fullPath: '/funds/real-estate'
+      preLoaderRoute: typeof FundsRealEstateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/goals/children': {
       id: '/goals/children'
       path: '/goals/children'
@@ -242,6 +322,10 @@ const rootRouteChildren: RootRouteChildren = {
   CookiePolicyRoute: CookiePolicyRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   TermsOfServiceRoute: TermsOfServiceRoute,
+  FundsBondRoute: FundsBondRoute,
+  FundsEquityRoute: FundsEquityRoute,
+  FundsMoneyMarketRoute: FundsMoneyMarketRoute,
+  FundsRealEstateRoute: FundsRealEstateRoute,
   GoalsChildrenRoute: GoalsChildrenRoute,
   GoalsEmergencyRoute: GoalsEmergencyRoute,
   GoalsProjectRoute: GoalsProjectRoute,
