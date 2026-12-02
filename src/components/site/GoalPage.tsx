@@ -112,7 +112,7 @@ export function GoalPage({ goal }: { goal: GoalPageContent }) {
         </div>
       </section>
 
-      <section className="awm-goal-download px-5 py-16 text-center md:px-10 md:py-20">
+      <section className="awm-goal-download mx-auto max-w-6xl px-5 py-16 text-center md:px-10 md:py-20">
         <p className="awm-goal-kicker awm-reveal">Your next chapter</p>
         <h2 className="awm-goal-heading awm-reveal mt-4">Make room for what matters.</h2>
         <p className="awm-reveal mt-5 text-base">Download Alpha Wolf Goals and start your plan.</p>
