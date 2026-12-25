@@ -6,8 +6,6 @@ import contactLounge from "@/assets/contact-lounge.jpg";
 import { Orbs } from "@/components/site/Orbs";
 import { CtaBand } from "@/components/site/CtaBand";
 import { Button } from "@/components/ui/button";
-import insuranceFamily from "@/assets/insurance-family.jpg.asset.json";
-import loanHero from "@/assets/loan-hero.jpg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -79,7 +77,7 @@ function AboutPage() {
 
       <section className="awm-goal-plan py-16 md:py-24">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1fr_1.4fr] md:px-10 lg:gap-16">
-          <img src={insuranceFamily.url} alt="An African family enjoying a walk together in a green park" loading="lazy" className="awm-insurance-photo awm-reveal" />
+          <img src="/images/insurance-family.jpg" alt="An African family enjoying a walk together in a green park" loading="lazy" className="awm-insurance-photo awm-reveal" />
           <div className="awm-reveal">
             <p className="awm-goal-kicker">Investing & protection</p>
             <h2 className="awm-goal-heading mt-4">Build wealth. Protect what matters.</h2>
@@ -113,7 +111,7 @@ function AboutPage() {
             <p className="mt-6 text-xs leading-relaxed text-muted-foreground">Loans are subject to approval and to the applicable rate, collateral and repayment terms.</p>
             <Button asChild variant="link" className="mt-5 h-auto px-0 text-primary"><Link to="/loans">Explore loans<ArrowRight /></Link></Button>
           </div>
-          <img src={loanHero.url} alt="A woman reviewing her goals on her smartphone at home" loading="lazy" className="awm-insurance-photo awm-reveal" />
+          <img src="/images/loan-hero.jpg" alt="A woman reviewing her goals on her smartphone at home" loading="lazy" className="awm-insurance-photo awm-reveal" />
         </div>
       </section>
 

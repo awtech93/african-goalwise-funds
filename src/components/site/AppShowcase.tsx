@@ -1,6 +1,5 @@
 import { Localized } from "@/lib/i18n/LanguageProvider";
 import { ShieldCheck, Target, TrendingUp } from "lucide-react";
-import screen from "@/assets/app-home-screen.jpg.asset.json";
 import { cn } from "@/lib/utils";
 
 /** Sleek device built in CSS around the real app screen. */
@@ -9,7 +8,7 @@ export function AppPhone({ className }: { className?: string }) {
     <div className={cn("relative rounded-[44px] bg-linear-to-br from-[#3a3d42] via-[#111214] to-[#000000] p-[3px] shadow-[0_50px_120px_-40px_rgba(0,79,113,0.55)]", className)}>
       <div className="rounded-[41px] bg-[#050505] p-[9px]">
         <div className="relative overflow-hidden rounded-[33px] bg-[#f2f6f8]">
-          <img src={screen.url} alt="Alpha Wolf Goals app home screen showing total goal value and my goals" width={800} height={1677} loading="lazy" className="block h-auto w-full" />
+          <img src="/images/app-home-screen.jpg" alt="Alpha Wolf Goals app home screen showing total goal value and my goals" width={800} height={1677} loading="lazy" className="block h-auto w-full" />
           <span className="pointer-events-none absolute inset-0 bg-linear-to-br from-white/25 via-transparent to-transparent" />
         </div>
       </div>

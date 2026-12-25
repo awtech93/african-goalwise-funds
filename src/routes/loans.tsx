@@ -1,7 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, CircleCheck, Clock, Lock, Percent, ShieldCheck, Sprout, TrendingUp, Wallet } from "lucide-react";
-import hero from "@/assets/loan-hero.jpg.asset.json";
-import need from "@/assets/loan-need.jpg.asset.json";
 import { Localized } from "@/lib/i18n/LanguageProvider";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -22,7 +20,7 @@ export const Route = createFileRoute("/loans")({
 function LoansPage() {
   return <Localized><div className="awm-goal-page awm-insurance-page">
     <section className="awm-goal-hero awm-insurance-hero awm-loan-hero">
-      <img src={hero.url} alt="A woman reviewing her goals on her smartphone at home" fetchPriority="high" className="awm-goal-hero-image" />
+      <img src="/images/loan-hero.jpg" alt="A woman reviewing her goals on her smartphone at home" fetchPriority="high" className="awm-goal-hero-image" />
       <div className="awm-goal-hero-shade" />
       <div className="awm-goal-hero-content mx-auto max-w-6xl px-5 md:px-10">
         <p className="awm-goal-kicker mt-5 flex items-center gap-2"><Lock className="size-4" />Goal-backed loans</p>
@@ -45,7 +43,7 @@ function LoansPage() {
 
     <section className="awm-goal-plan py-16 md:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1fr_1.4fr] md:px-10 lg:gap-16">
-        <img src={need.url} alt="A man paying a mechanic for an urgent car repair" loading="lazy" className="awm-insurance-photo awm-reveal" />
+        <img src="/images/loan-need.jpg" alt="A man paying a mechanic for an urgent car repair" loading="lazy" className="awm-insurance-photo awm-reveal" />
         <div className="awm-reveal"><span className="awm-insurance-icon"><Wallet className="size-6" /></span><p className="awm-goal-kicker mt-5">When life needs cash</p><h2 className="awm-goal-heading mt-4">Don’t break your long-term plan.</h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">An urgent repair, a medical bill or a business opportunity can arrive at the wrong time. Selling investments to cover it can mean losing future growth — and starting your goal over.</p>
           <p className="awm-goal-note mt-6">A goal-backed loan lets you cover the need now and repay over time, while your retirement, children or project goals stay invested.</p>

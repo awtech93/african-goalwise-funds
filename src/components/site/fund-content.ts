@@ -1,8 +1,3 @@
-import image0 from "@/assets/fund-money-market.jpg.asset.json";
-import image1 from "@/assets/fund-equity.jpg.asset.json";
-import image2 from "@/assets/fund-bond.jpg.asset.json";
-import image3 from "@/assets/fund-real-estate.jpg.asset.json";
-
 export const FUND_PAGES = [
 {
   "id": "money-market",
@@ -46,7 +41,7 @@ export const FUND_PAGES = [
     }
   ]
 ,
-  "image": image0.url
+  "image": "/images/fund-money-market.jpg"
 },
 {
   "id": "equity",
@@ -90,7 +85,7 @@ export const FUND_PAGES = [
     }
   ]
 ,
-  "image": image1.url
+  "image": "/images/fund-equity.jpg"
 },
 {
   "id": "bond",
@@ -134,7 +129,7 @@ export const FUND_PAGES = [
     }
   ]
 ,
-  "image": image2.url
+  "image": "/images/fund-bond.jpg"
 },
 {
   "id": "real-estate",
@@ -178,7 +173,7 @@ export const FUND_PAGES = [
     }
   ]
 ,
-  "image": image3.url
+  "image": "/images/fund-real-estate.jpg"
 }
 ] as const;
 

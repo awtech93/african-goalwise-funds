@@ -1,7 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, HeartPulse, ShieldCheck, Users, Wallet, Target, CircleCheck } from "lucide-react";
-import family from "@/assets/insurance-family.jpg.asset.json";
-import health from "@/assets/insurance-health.jpg.asset.json";
 import { Localized } from "@/lib/i18n/LanguageProvider";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -22,7 +20,7 @@ export const Route = createFileRoute("/insurance")({
 function InsurancePage() {
   return <Localized><div className="awm-goal-page awm-insurance-page">
     <section className="awm-goal-hero awm-insurance-hero">
-      <img src={family.url} alt="An African family enjoying a walk together in a green park" fetchPriority="high" className="awm-goal-hero-image" />
+      <img src="/images/insurance-family.jpg" alt="An African family enjoying a walk together in a green park" fetchPriority="high" className="awm-goal-hero-image" />
       <div className="awm-goal-hero-shade" />
       <div className="awm-goal-hero-content mx-auto max-w-6xl px-5 md:px-10">
         <p className="awm-goal-kicker mt-5 flex items-center gap-2"><ShieldCheck className="size-4" />Health & term life insurance</p>
@@ -43,7 +41,7 @@ function InsurancePage() {
 
     <section className="awm-goal-plan py-16 md:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1fr_1.4fr] md:px-10 lg:gap-16">
-        <img src={health.url} alt="A doctor listening to a patient in a modern African clinic" loading="lazy" className="awm-insurance-photo awm-reveal" />
+        <img src="/images/insurance-health.jpg" alt="A doctor listening to a patient in a modern African clinic" loading="lazy" className="awm-insurance-photo awm-reveal" />
         <div className="awm-reveal"><span className="awm-insurance-icon"><HeartPulse className="size-6" /></span><p className="awm-goal-kicker mt-5">Health insurance</p><h2 className="awm-goal-heading mt-4">Protect your everyday resilience.</h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">You pay a premium for cover that helps with eligible medical expenses, subject to your policy’s limits and conditions. Covered services, provider networks and claims arrangements vary by policy.</p>
           <p className="awm-goal-note mt-6">A medical bill can interrupt more than your routine. Suitable health cover can reduce the amount you need to take from savings or investments, helping you stay focused on longer-term goals.</p>
@@ -59,7 +57,7 @@ function InsurancePage() {
         <InsuranceChecklist items={["Match the cover period to the years your dependants need support.", "Review your beneficiaries and benefit amount as life changes.", "Pure term life cover is protection, not an investment or savings pot."]} />
         <p className="mt-6 text-xs leading-relaxed text-muted-foreground">If the term ends without a covered claim, pure term life insurance generally has no maturity payout. Check the specific policy terms.</p>
       </div>
-      <img src={family.url} alt="An African family enjoying a walk together in a green park" loading="lazy" className="awm-insurance-photo awm-reveal" />
+      <img src="/images/insurance-family.jpg" alt="An African family enjoying a walk together in a green park" loading="lazy" className="awm-insurance-photo awm-reveal" />
     </section>
 
     <section className="awm-goal-plan py-16 md:py-24"><div className="mx-auto max-w-6xl px-5 md:px-10">
